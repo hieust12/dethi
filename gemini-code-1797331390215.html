@@ -1,0 +1,2480 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="theme-color" content="#047857">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Địa Lí 12 - Đề 01 & 03">
+    <title>Ôn Tập Cuối HKI - Địa Lí 12 (Đề 01 &amp; Đề 03)</title>
+    <link rel="manifest" href='data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22%C3%94n%20T%E1%BA%ADp%20%C4%90%E1%BB%8Ba%20L%C3%AD%2012%20-%20%C4%90%E1%BB%81%2001%20%26%2003%22%2C%22short_name%22%3A%22%C4%90%E1%BB%8Ba%20L%C3%AD%2012%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23f1f5f9%22%2C%22theme_color%22%3A%22%23047857%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%2C%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Crect%20width%3D%27100%27%20height%3D%27100%27%20rx%3D%2720%27%20fill%3D%27%23047857%27%2F%3E%3Ctext%20x%3D%2750%27%20y%3D%2768%27%20font-size%3D%2755%27%20text-anchor%3D%27middle%27%20fill%3D%27white%27%3E%F0%9F%8C%8F%3C%2Ftext%3E%3C%2Fsvg%3E%22%2C%22sizes%22%3A%22192x192%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D'>
+    <style>
+        :root {
+            --bg-body: #f1f5f9;
+            --bg-surface: #ffffff;
+            --bg-subtle: #f8fafc;
+            --bg-muted: #e2e8f0;
+            --text-primary: #0f172a;
+            --text-secondary: #475569;
+            --text-muted: #64748b;
+            --border-color: #cbd5e1;
+            --border-light: #e2e8f0;
+
+            --brand-primary: #047857;
+            --brand-primary-hover: #065f46;
+            --brand-light: #ecfdf5;
+            --brand-border: #a7f3d0;
+            --brand-text: #065f46;
+
+            --accent-teal: #0f766e;
+            --accent-teal-bg: #f0fdfa;
+            --accent-amber: #b45309;
+            --accent-amber-bg: #fffbeb;
+            --accent-blue-bg: #eff6ff;
+            --accent-blue-border: #bfdbfe;
+            --accent-blue-text: #1e3a8a;
+
+            --success-bg: #dcfce7;
+            --success-border: #22c55e;
+            --success-text: #14532d;
+            --success-solid: #16a34a;
+
+            --danger-bg: #fee2e2;
+            --danger-border: #ef4444;
+            --danger-text: #7f1d1d;
+            --danger-solid: #dc2626;
+
+            --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+            --radius-md: 10px;
+            --radius-lg: 14px;
+            --radius-xl: 18px;
+        }
+
+        [data-theme="dark"] {
+            --bg-body: #0b1120;
+            --bg-surface: #1e293b;
+            --bg-subtle: #151e32;
+            --bg-muted: #334155;
+            --text-primary: #f1f5f9;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --border-color: #334155;
+            --border-light: #273549;
+
+            --brand-primary: #10b981;
+            --brand-primary-hover: #059669;
+            --brand-light: #064e3b;
+            --brand-border: #047857;
+            --brand-text: #a7f3d0;
+
+            --accent-teal: #2dd4bf;
+            --accent-teal-bg: #134e4a;
+            --accent-amber: #fbbf24;
+            --accent-amber-bg: #451a03;
+            --accent-blue-bg: #172554;
+            --accent-blue-border: #1e40af;
+            --accent-blue-text: #bfdbfe;
+
+            --success-bg: #052e16;
+            --success-border: #22c55e;
+            --success-text: #bbf7d0;
+            --success-solid: #16a34a;
+
+            --danger-bg: #450a0a;
+            --danger-border: #ef4444;
+            --danger-text: #fecaca;
+            --danger-solid: #dc2626;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.55;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--text-primary);
+            padding-bottom: 92px;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .app-header {
+            background: linear-gradient(135deg, #065f46 0%, #047857 55%, #0f766e 100%);
+            color: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            box-shadow: var(--shadow-md);
+        }
+
+        .header-top {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 12px 16px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .brand-title {
+            font-size: 1.15rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            letter-spacing: -0.01em;
+        }
+
+        .brand-subtitle {
+            font-size: 0.78rem;
+            color: #d1fae5;
+            margin-top: 2px;
+        }
+
+        .header-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .btn-header {
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            background: rgba(255, 255, 255, 0.14);
+            color: #ffffff;
+            padding: 7px 11px;
+            border-radius: var(--radius-md);
+            font-size: 0.8rem;
+            font-weight: 600;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            transition: background 0.15s ease, transform 0.1s ease;
+            min-height: 36px;
+        }
+
+        .btn-header:hover {
+            background: rgba(255, 255, 255, 0.24);
+        }
+
+        .btn-header:active {
+            transform: scale(0.97);
+        }
+
+        .btn-header-solid {
+            background: #ffffff;
+            color: #065f46;
+            border-color: #ffffff;
+        }
+
+        .btn-header-solid:hover {
+            background: #ecfdf5;
+        }
+
+        .status-bar {
+            background: rgba(0, 0, 0, 0.22);
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .status-bar-inner {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 7px 16px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            font-size: 0.82rem;
+        }
+
+        .stats-group {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .stat-highlight {
+            color: #fde047;
+            font-weight: 700;
+        }
+
+        .stat-green {
+            color: #86efac;
+            font-weight: 700;
+        }
+
+        .offline-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(16, 185, 129, 0.25);
+            border: 1px solid rgba(110, 231, 183, 0.45);
+            color: #ecfdf5;
+            padding: 2px 9px;
+            border-radius: 999px;
+            font-size: 0.74rem;
+            font-weight: 600;
+            transition: opacity 0.25s ease;
+        }
+
+        .offline-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #4ade80;
+            display: inline-block;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .control-panel {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 14px 16px;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .control-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .mode-switcher {
+            display: inline-flex;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 3px;
+            gap: 3px;
+            flex-wrap: wrap;
+        }
+
+        .mode-btn {
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            padding: 6px 12px;
+            border-radius: 7px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            min-height: 34px;
+        }
+
+        .mode-btn.active {
+            background: var(--brand-primary);
+            color: #ffffff;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .filter-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .filter-chip {
+            border: 1px solid var(--border-color);
+            background: var(--bg-subtle);
+            color: var(--text-secondary);
+            padding: 5px 11px;
+            border-radius: 999px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            min-height: 32px;
+        }
+
+        .filter-chip.active {
+            background: var(--brand-light);
+            border-color: var(--brand-primary);
+            color: var(--brand-text);
+        }
+
+        .palette-wrapper {
+            border-top: 1px solid var(--border-light);
+            padding-top: 10px;
+        }
+
+        .palette-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 8px;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            font-weight: 600;
+        }
+
+        .palette-legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 0.74rem;
+        }
+
+        .legend-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .legend-box {
+            width: 11px;
+            height: 11px;
+            border-radius: 3px;
+            border: 1px solid var(--border-color);
+        }
+
+        .palette-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .pal-btn {
+            min-width: 38px;
+            height: 30px;
+            padding: 0 6px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-subtle);
+            color: var(--text-secondary);
+            font-size: 0.74rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.1s ease;
+        }
+
+        .pal-btn:hover {
+            transform: translateY(-1px);
+            border-color: var(--brand-primary);
+        }
+
+        .pal-btn.done {
+            background: var(--accent-blue-bg);
+            border-color: #60a5fa;
+            color: var(--accent-blue-text);
+        }
+
+        .pal-btn.correct {
+            background: var(--success-bg);
+            border-color: var(--success-border);
+            color: var(--success-text);
+        }
+
+        .pal-btn.wrong {
+            background: var(--danger-bg);
+            border-color: var(--danger-border);
+            color: var(--danger-text);
+        }
+
+        .quiz-section {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .section-banner {
+            padding: 14px 18px;
+            border-bottom: 1px solid var(--border-light);
+        }
+
+        .banner-p1 {
+            background: var(--brand-light);
+            border-bottom-color: var(--brand-border);
+        }
+
+        .banner-p2 {
+            background: var(--accent-teal-bg);
+        }
+
+        .banner-p3 {
+            background: var(--accent-amber-bg);
+        }
+
+        .section-title {
+            font-size: 1.02rem;
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .section-desc {
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+            margin-top: 3px;
+        }
+
+        .section-body {
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .q-card {
+            border-bottom: 1px solid var(--border-light);
+            padding-bottom: 20px;
+            scroll-margin-top: 130px;
+        }
+
+        .q-card:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .q-card.hidden-by-filter {
+            display: none;
+        }
+
+        .q-text {
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 10px;
+        }
+
+        .table-scroll {
+            overflow-x: auto;
+            margin: 10px 0 12px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+
+        .table-caption {
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--text-secondary);
+            padding: 7px 10px;
+            background: var(--bg-subtle);
+            border-bottom: 1px solid var(--border-color);
+            text-align: center;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.84rem;
+            text-align: left;
+            background: var(--bg-surface);
+        }
+
+        .data-table th, .data-table td {
+            border: 1px solid var(--border-color);
+            padding: 7px 10px;
+        }
+
+        .data-table th {
+            background: var(--bg-subtle);
+            font-weight: 700;
+            color: var(--text-primary);
+        }
+
+        .data-table td.num, .data-table th.num {
+            text-align: right;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .data-table.center th, .data-table.center td {
+            text-align: center;
+            padding: 7px 8px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .table-source {
+            font-size: 0.75rem;
+            font-style: italic;
+            color: var(--text-muted);
+            text-align: right;
+            margin-top: -6px;
+            margin-bottom: 10px;
+        }
+
+        .options-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 9px;
+            margin-top: 10px;
+        }
+
+        @media (min-width: 640px) {
+            .options-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        .opt-btn {
+            width: 100%;
+            text-align: left;
+            padding: 11px 14px;
+            border-radius: var(--radius-md);
+            border: 1.5px solid var(--border-color);
+            background: var(--bg-surface);
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            min-height: 44px;
+            line-height: 1.4;
+        }
+
+        .opt-btn:hover {
+            border-color: var(--brand-primary);
+            background: var(--bg-subtle);
+        }
+
+        .opt-btn.selected-exam {
+            border-color: #2563eb;
+            background: var(--accent-blue-bg);
+            color: var(--accent-blue-text);
+            font-weight: 600;
+        }
+
+        .opt-btn.is-correct {
+            border-color: var(--success-border);
+            background: var(--success-bg);
+            color: var(--success-text);
+            font-weight: 700;
+        }
+
+        .opt-btn.is-wrong {
+            border-color: var(--danger-border);
+            background: var(--danger-bg);
+            color: var(--danger-text);
+            font-weight: 600;
+        }
+
+        .opt-btn.is-dimmed {
+            opacity: 0.65;
+        }
+
+        .p2-box {
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 14px;
+            scroll-margin-top: 130px;
+        }
+
+        .p2-box.hidden-by-filter {
+            display: none;
+        }
+
+        .p2-context {
+            font-size: 0.92rem;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+        }
+
+        .p2-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .p2-item {
+            background: var(--bg-surface);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            padding: 12px;
+        }
+
+        .p2-item-top {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        @media (min-width: 640px) {
+            .p2-item-top {
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+            }
+        }
+
+        .p2-statement {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            flex: 1;
+        }
+
+        .tf-group {
+            display: flex;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+
+        .tf-btn {
+            padding: 7px 16px;
+            border-radius: 8px;
+            border: 1.5px solid var(--border-color);
+            background: var(--bg-subtle);
+            color: var(--text-secondary);
+            font-size: 0.8rem;
+            font-weight: 700;
+            cursor: pointer;
+            min-height: 36px;
+            min-width: 68px;
+            transition: all 0.15s ease;
+        }
+
+        .tf-btn:hover {
+            border-color: var(--brand-primary);
+        }
+
+        .tf-btn.selected-exam {
+            background: #2563eb;
+            border-color: #2563eb;
+            color: #ffffff;
+        }
+
+        .tf-btn.is-correct-solid {
+            background: var(--success-solid);
+            border-color: var(--success-solid);
+            color: #ffffff;
+        }
+
+        .tf-btn.is-correct-hint {
+            background: var(--success-bg);
+            border-color: var(--success-border);
+            color: var(--success-text);
+        }
+
+        .tf-btn.is-wrong-solid {
+            background: var(--danger-solid);
+            border-color: var(--danger-solid);
+            color: #ffffff;
+        }
+
+        .p3-input-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .p3-input {
+            width: 170px;
+            padding: 9px 13px;
+            border-radius: var(--radius-md);
+            border: 1.5px solid var(--border-color);
+            background: var(--bg-surface);
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            font-weight: 700;
+            min-height: 42px;
+        }
+
+        .p3-input:focus {
+            outline: none;
+            border-color: var(--brand-primary);
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+        }
+
+        .p3-input.is-correct {
+            border-color: var(--success-border);
+            background: var(--success-bg);
+            color: var(--success-text);
+        }
+
+        .p3-input.is-wrong {
+            border-color: var(--danger-border);
+            background: var(--danger-bg);
+            color: var(--danger-text);
+        }
+
+        .p3-unit {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+        }
+
+        .btn-check {
+            background: var(--brand-primary);
+            color: #ffffff;
+            border: none;
+            border-radius: var(--radius-md);
+            padding: 9px 16px;
+            font-size: 0.86rem;
+            font-weight: 600;
+            cursor: pointer;
+            min-height: 42px;
+            transition: background 0.15s ease;
+        }
+
+        .btn-check:hover {
+            background: var(--brand-primary-hover);
+        }
+
+        .p3-status {
+            font-size: 0.86rem;
+            font-weight: 700;
+        }
+
+        .text-ok { color: var(--success-solid); }
+        .text-err { color: var(--danger-solid); }
+
+        .exp-box {
+            margin-top: 12px;
+            padding: 12px 14px;
+            border-radius: var(--radius-md);
+            background: var(--accent-blue-bg);
+            border: 1px solid var(--accent-blue-border);
+            color: var(--accent-blue-text);
+            font-size: 0.88rem;
+            line-height: 1.5;
+        }
+
+        .exp-box.hidden {
+            display: none;
+        }
+
+        .exp-title {
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--bg-surface);
+            border-top: 1px solid var(--border-color);
+            padding: 10px 16px;
+            z-index: 35;
+            box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.06);
+        }
+
+        .bottom-bar-inner {
+            max-width: 960px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .btn-primary-lg {
+            background: var(--brand-primary);
+            color: #ffffff;
+            border: none;
+            border-radius: 999px;
+            padding: 10px 22px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: var(--shadow-md);
+            min-height: 42px;
+            transition: background 0.15s ease, transform 0.1s ease;
+        }
+
+        .btn-primary-lg:hover {
+            background: var(--brand-primary-hover);
+        }
+
+        .btn-primary-lg:active {
+            transform: scale(0.98);
+        }
+
+        .btn-top {
+            background: var(--bg-subtle);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 999px;
+            padding: 9px 15px;
+            font-size: 0.84rem;
+            font-weight: 600;
+            cursor: pointer;
+            min-height: 40px;
+        }
+
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.65);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 60;
+            padding: 16px;
+        }
+
+        .modal-backdrop.open {
+            display: flex;
+        }
+
+        .modal-card {
+            background: var(--bg-surface);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-xl);
+            max-width: 440px;
+            width: 100%;
+            padding: 24px;
+            box-shadow: var(--shadow-lg);
+            text-align: center;
+        }
+
+        .modal-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            background: var(--brand-light);
+            color: var(--brand-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.75rem;
+            margin: 0 auto 12px;
+        }
+
+        .modal-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .modal-sub {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        .score-box {
+            background: var(--bg-subtle);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 16px;
+            margin-bottom: 18px;
+        }
+
+        .big-score {
+            font-size: 2.4rem;
+            font-weight: 800;
+            color: var(--brand-primary);
+            line-height: 1.1;
+        }
+
+        .score-breakdown {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin-top: 14px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.8rem;
+        }
+
+        .sb-label {
+            color: var(--text-muted);
+            font-size: 0.75rem;
+        }
+
+        .sb-val {
+            font-weight: 700;
+            margin-top: 2px;
+        }
+
+        .modal-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn-modal {
+            flex: 1;
+            padding: 10px 14px;
+            border-radius: var(--radius-md);
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            border: 1px solid var(--border-color);
+            min-height: 42px;
+        }
+
+        .btn-modal-secondary {
+            background: var(--bg-subtle);
+            color: var(--text-primary);
+        }
+
+        .btn-modal-primary {
+            background: var(--brand-primary);
+            color: #ffffff;
+            border-color: var(--brand-primary);
+        }
+
+        .btn-modal-danger {
+            background: var(--danger-solid);
+            color: #ffffff;
+            border-color: var(--danger-solid);
+        }
+
+        .toast {
+            position: fixed;
+            top: 112px;
+            right: 16px;
+            background: #0f172a;
+            color: #ffffff;
+            padding: 9px 14px;
+            border-radius: var(--radius-md);
+            font-size: 0.82rem;
+            font-weight: 600;
+            box-shadow: var(--shadow-lg);
+            z-index: 70;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(-8px);
+            transition: all 0.2s ease;
+        }
+
+        .toast.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="app-header">
+        <div class="header-top">
+            <div>
+                <h1 class="brand-title">🌏 ÔN TẬP CUỐI HKI - ĐỊA LÍ 12</h1>
+                <p class="brand-subtitle" id="exam-subtitle">Đề 01 (37 ý) • Năm học 2026 - 2027 • Chạy 100% Ngoại Tuyến</p>
+            </div>
+            <div class="header-actions">
+                <button type="button" class="btn-header" onclick="toggleTheme()" id="theme-btn" title="Đổi giao diện Sáng / Tối">
+                    🌓 Giao diện
+                </button>
+                <button type="button" class="btn-header btn-header-solid" onclick="downloadQuiz()">
+                    ⬇ Tải app (.html)
+                </button>
+                <button type="button" class="btn-header" onclick="openResetModal()" title="Xóa tiến độ đề hiện tại và làm lại từ đầu">
+                    ↺ Làm lại đề
+                </button>
+            </div>
+        </div>
+
+        <div class="status-bar">
+            <div class="status-bar-inner">
+                <div class="stats-group">
+                    <span>Đã làm: <span id="answered-count" class="stat-highlight">0</span>/<span id="total-count">37</span> ý</span>
+                    <span id="correct-wrapper">Đúng: <span id="correct-count" class="stat-green">0</span></span>
+                    <span>Thời gian: <span id="timer-display" class="stat-highlight">00:00</span></span>
+                    <span class="offline-badge" id="save-badge"><span class="offline-dot"></span> Đã lưu ngoại tuyến</span>
+                </div>
+                <div>
+                    Điểm: <span id="score-display" class="stat-highlight" style="font-size: 1rem;">0.00</span> / 10
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Control Panel & Question Palette -->
+        <section class="control-panel" aria-label="Chọn đề, chế độ làm bài và điều hướng câu hỏi">
+            <div class="control-row">
+                <div class="mode-switcher" role="group" aria-label="Chọn bộ đề">
+                    <button type="button" class="mode-btn active" id="exam-tab-de01" onclick="switchExam('de01')">
+                        📘 Đề 01 (15 câu P.I)
+                    </button>
+                    <button type="button" class="mode-btn" id="exam-tab-de03" onclick="switchExam('de03')">
+                        📗 Đề 03 (18 câu P.I)
+                    </button>
+                </div>
+
+                <div class="mode-switcher" role="group" aria-label="Chế độ làm bài">
+                    <button type="button" class="mode-btn active" id="mode-practice" onclick="setMode('practice')">
+                        📖 Luyện tập
+                    </button>
+                    <button type="button" class="mode-btn" id="mode-exam" onclick="setMode('exam')">
+                        ⏱ Thi thử
+                    </button>
+                </div>
+
+                <div class="filter-group" role="group" aria-label="Lọc câu hỏi">
+                    <button type="button" class="filter-chip active" id="filter-all" onclick="setFilter('all')">Tất cả</button>
+                    <button type="button" class="filter-chip" id="filter-unanswered" onclick="setFilter('unanswered')">Chưa làm</button>
+                    <button type="button" class="filter-chip" id="filter-wrong" onclick="setFilter('wrong')">Câu làm sai</button>
+                </div>
+            </div>
+
+            <div class="palette-wrapper">
+                <div class="palette-header">
+                    <span>Bảng điều hướng nhanh (Chạm để nhảy tới câu):</span>
+                    <div class="palette-legend">
+                        <span class="legend-item"><span class="legend-box" style="background: var(--bg-subtle);"></span> Chưa làm</span>
+                        <span class="legend-item"><span class="legend-box" style="background: var(--accent-blue-bg); border-color: #60a5fa;"></span> Đã chọn</span>
+                        <span class="legend-item"><span class="legend-box" style="background: var(--success-bg); border-color: var(--success-border);"></span> Đúng</span>
+                        <span class="legend-item"><span class="legend-box" style="background: var(--danger-bg); border-color: var(--danger-border);"></span> Sai</span>
+                    </div>
+                </div>
+                <div class="palette-grid" id="question-palette"></div>
+            </div>
+        </section>
+
+        <!-- Dynamic Quiz Container -->
+        <div id="quiz-container" style="display: flex; flex-direction: column; gap: 20px;"></div>
+    </main>
+
+    <!-- Floating Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="bottom-bar-inner">
+            <button type="button" class="btn-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑ Lên đầu trang</button>
+            <button type="button" class="btn-primary-lg" id="submit-action-btn" onclick="handleMainAction()">
+                🏁 Nộp bài &amp; Xem tổng kết
+            </button>
+        </div>
+    </div>
+
+    <!-- Summary Modal -->
+    <div id="summary-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title-text">
+        <div class="modal-card">
+            <div class="modal-icon">🏆</div>
+            <h2 class="modal-title" id="modal-title-text">Kết Quả Ôn Tập</h2>
+            <p class="modal-sub" id="modal-time-sub">Môn Địa Lí 12 • Thời gian làm bài: 00:00</p>
+
+            <div class="score-box">
+                <div class="big-score" id="modal-score">0.00</div>
+                <div style="font-size: 0.75rem; color: var(--text-muted); font-weight: 700; margin-top: 4px;">THANG ĐIỂM 10 (CHUẨN BỘ GD&amp;ĐT)</div>
+                <div class="score-breakdown">
+                    <div>
+                        <div class="sb-label" id="modal-p1-label">Phần I (15 câu)</div>
+                        <div class="sb-val" id="modal-p1">0/15 (0.00đ)</div>
+                    </div>
+                    <div>
+                        <div class="sb-label">Phần II (4 câu)</div>
+                        <div class="sb-val" id="modal-p2">0/16 (0.00đ)</div>
+                    </div>
+                    <div>
+                        <div class="sb-label">Phần III (6 câu)</div>
+                        <div class="sb-val" id="modal-p3">0/6 (0.00đ)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-actions">
+                <button type="button" class="btn-modal btn-modal-secondary" onclick="closeSummaryModal()">Xem chi tiết bài làm</button>
+                <button type="button" class="btn-modal btn-modal-primary" onclick="closeSummaryModal(); openResetModal();">Làm lại đề</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confirm Reset Modal -->
+    <div id="reset-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+        <div class="modal-card">
+            <div class="modal-icon" style="background: var(--danger-bg); color: var(--danger-solid);">↺</div>
+            <h2 class="modal-title" id="reset-modal-title">Làm lại đề hiện tại?</h2>
+            <p class="modal-sub">Toàn bộ đáp án đã chọn, điểm số và thời gian lưu ngoại tuyến của đề đang mở sẽ bị xóa sạch.</p>
+            <div class="modal-actions">
+                <button type="button" class="btn-modal btn-modal-secondary" onclick="closeResetModal()">Hủy bỏ</button>
+                <button type="button" class="btn-modal btn-modal-danger" onclick="confirmResetQuiz()">Xóa &amp; Làm lại</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast"></div>
+
+    <script>
+        const STORAGE_KEY_PREFIX = 'dia_li_12_combo_01_03_v1_';
+        const ACTIVE_EXAM_KEY = 'dia_li_12_combo_active_exam_v1';
+        const THEME_KEY = 'dia_li_12_combo_theme_v1';
+
+        const EXAMS = {
+            de01: {
+                id: 'de01',
+                name: 'Đề 01',
+                subtitle: 'Đề 01 (37 ý) • Năm học 2026 - 2027 • Chạy 100% Ngoại Tuyến',
+                p1PointPerQuestion: 0.30,
+                part1: [
+                    {
+                        id: "p1_1", num: 1,
+                        q: "Câu 1. Nhóm cây nào sau đây chiếm tỉ trọng lớn nhất trong cơ cấu diện tích trồng trọt ở nước ta hiện nay?",
+                        options: ["A. Cây ăn quả.", "B. Cây lương thực.", "C. Cây rau đậu.", "D. Cây công nghiệp."],
+                        ans: 1,
+                        exp: "Trong cơ cấu diện tích gieo trồng các loại cây ở nước ta, cây lương thực (chủ yếu là cây lúa) luôn chiếm tỉ trọng lớn nhất nhằm đảm bảo an ninh lương thực quốc gia."
+                    },
+                    {
+                        id: "p1_2", num: 2,
+                        q: "Câu 2. Thành phần kinh tế nào sau đây có vai trò quan trọng trong thu hút vốn và công nghệ thông qua đầu tư trực tiếp nước ngoài?",
+                        options: ["A. Kinh tế tập thể.", "B. Kinh tế có vốn đầu tư nước ngoài.", "C. Kinh tế tư nhân.", "D. Kinh tế nhà nước."],
+                        ans: 1,
+                        exp: "Khu vực kinh tế có vốn đầu tư nước ngoài (FDI) giữ vai trò quan trọng trong việc thu hút nguồn vốn, công nghệ hiện đại, kinh nghiệm quản lí và mở rộng thị trường xuất khẩu."
+                    },
+                    {
+                        id: "p1_3", num: 3,
+                        q: "Câu 3. Nhận định nào sau đây đúng với sự chuyển dịch cơ cấu kinh tế ở nước ta?",
+                        options: [
+                            "A. Chuyển dịch cơ cấu kinh tế theo lãnh thổ là sự thay đổi cơ cấu kinh tế giữa các nhóm ngành theo hướng công nghiệp hoá, hiện đại hoá.",
+                            "B. Cơ cấu thành phần kinh tế đang chuyển dịch theo hướng giảm vai trò của khu vực kinh tế có vốn đầu tư nước ngoài.",
+                            "C. Phát triển nền kinh tế theo hướng bền vững là mục tiêu quan trọng trong quá trình chuyển dịch cơ cấu kinh tế.",
+                            "D. Sự xuất hiện vùng kinh tế trọng điểm, vùng kinh tế động lực là biểu hiện của chuyển dịch cơ cấu kinh tế theo ngành."
+                        ],
+                        ans: 2,
+                        exp: "Phát triển bền vững (gắn tăng trưởng kinh tế với tiến bộ xã hội và bảo vệ môi trường) là mục tiêu xuyên suốt của chuyển dịch cơ cấu kinh tế. (A nhầm định nghĩa chuyển dịch ngành; B sai vì FDI tăng vai trò; D là chuyển dịch theo lãnh thổ)."
+                    },
+                    {
+                        id: "p1_4", num: 4,
+                        q: "Câu 4. Năm 2024, xét theo mục đích sử dụng, loại rừng nào sau đây có diện tích lớn nhất ở nước ta?",
+                        options: ["A. Rừng sản xuất.", "B. Rừng đặc dụng.", "C. Rừng trồng.", "D. Rừng phòng hộ."],
+                        ans: 0,
+                        exp: "Xét theo mục đích sử dụng, rừng nước ta chia thành 3 loại: rừng sản xuất, rừng phòng hộ và rừng đặc dụng. Trong đó, rừng sản xuất chiếm diện tích lớn nhất (trên 50% tổng diện tích rừng)."
+                    },
+                    {
+                        id: "p1_5", num: 5,
+                        q: "Câu 5. Cơ cấu kinh tế nước ta hiện nay đang chuyển dịch theo hướng",
+                        options: [
+                            "A. công nghiệp hóa, hiện đại hóa.",
+                            "B. ứng dụng khoa học – công nghệ cao.",
+                            "C. hiện đại hóa, tin học hóa.",
+                            "D. tăng cường mạnh mẽ liên kết quốc tế."
+                        ],
+                        ans: 0,
+                        exp: "Xu hướng chuyển dịch cơ cấu kinh tế tổng quát và quan trọng nhất của nước ta hiện nay là theo hướng công nghiệp hóa, hiện đại hóa (giảm tỉ trọng nông - lâm - thủy sản, tăng tỉ trọng công nghiệp - xây dựng và dịch vụ)."
+                    },
+                    {
+                        id: "p1_6", num: 6,
+                        q: "Câu 6. Vùng trồng cây ăn quả lớn nhất ở nước ta là",
+                        options: ["A. Đồng bằng sông Cửu Long.", "B. Bắc Trung Bộ.", "C. Đồng bằng sông Hồng.", "D. Trung du và miền núi Bắc Bộ."],
+                        ans: 0,
+                        exp: "Đồng bằng sông Cửu Long có khí hậu cận xích đạo nóng ẩm quanh năm, đất phù sa màu mỡ, nguồn nước ngọt dồi dào nên là vùng trồng cây ăn quả nhiệt đới lớn nhất cả nước."
+                    },
+                    {
+                        id: "p1_7", num: 7,
+                        q: "Câu 7. Nhân tố nào sau đây tác động chủ yếu đến sự đa dạng loại hình du lịch ở nước ta hiện nay?",
+                        options: [
+                            "A. Lao động làm du lịch và cơ sở vật chất kĩ thuật, cơ sở hạ tầng.",
+                            "B. Tài nguyên du lịch và nhu cầu của du khách trong, ngoài nước.",
+                            "C. Định hướng ưu tiên phát triển du lịch và các nguồn vốn đầu tư.",
+                            "D. Nhu cầu của du khách trong, ngoài nước và điều kiện phục vụ."
+                        ],
+                        ans: 1,
+                        exp: "Tài nguyên du lịch phong phú (tự nhiên và văn hóa) là cơ sở tạo ra nhiều loại hình du lịch khác nhau, kết hợp với nhu cầu đa dạng của du khách trong và ngoài nước thúc đẩy việc phát triển các loại hình du lịch mới."
+                    },
+                    {
+                        id: "p1_8", num: 8,
+                        q: "Câu 8. Các mặt hàng xuất khẩu của nước ta có vị trí cao trên thị trường thế giới là",
+                        options: [
+                            "A. đồ gỗ, công nghiệp nhẹ và tiểu thủ công nghiệp.",
+                            "B. nông sản, công nghiệp nặng và khoáng sản.",
+                            "C. nông sản, thuỷ sản và hàng điện tử.",
+                            "D. hàng điện tử, hàng tiêu dùng và khoáng sản."
+                        ],
+                        ans: 2,
+                        exp: "Việt Nam nằm trong nhóm các quốc gia xuất khẩu hàng đầu thế giới về nhiều mặt hàng nông sản (gạo, cà phê, hồ tiêu, hạt điều), thủy sản (tôm, cá tra) và nhóm hàng điện tử, máy vi tính, linh kiện."
+                    },
+                    {
+                        id: "p1_9", num: 9,
+                        q: "Câu 9. Cho bảng số liệu giá trị xuất, nhập khẩu hàng hóa của nước ta, năm 2010 và 2021. Theo bảng số liệu trên, cho biết giá trị nhập siêu năm 2010 và giá trị xuất siêu năm 2021 lần lượt là bao nhiêu tỉ USD?",
+                        table: `
+                            <div class="table-scroll">
+                            <div class="table-caption">GIÁ TRỊ XUẤT, NHẬP KHẨU HÀNG HÓA CỦA NƯỚC TA, NĂM 2010 VÀ 2021 (Đơn vị: tỉ USD)</div>
+                            <table class="data-table center">
+                                <thead><tr><th>Năm</th><th>2010</th><th>2021</th></tr></thead>
+                                <tbody>
+                                    <tr><td style="text-align:left"><strong>Xuất khẩu hàng hóa</strong></td><td>72,2</td><td>336,2</td></tr>
+                                    <tr><td style="text-align:left"><strong>Nhập khẩu hàng hóa</strong></td><td>84,8</td><td>332,9</td></tr>
+                                </tbody>
+                            </table>
+                            </div>
+                            <div class="table-source">(Nguồn: https://www.gso.gov.vn/)</div>
+                        `,
+                        options: ["A. 157 và 669,1.", "B. -12,6 và -3,3.", "C. -12,6 và 3,3.", "D. 12,6 và 3,3."],
+                        ans: 3,
+                        exp: "Giá trị nhập siêu = Nhập khẩu - Xuất khẩu (năm 2010: 84,8 - 72,2 = 12,6 tỉ USD). Giá trị xuất siêu = Xuất khẩu - Nhập khẩu (năm 2021: 336,2 - 332,9 = 3,3 tỉ USD). Khi gọi tên là 'giá trị nhập siêu' và 'giá trị xuất siêu' thì lấy giá trị dương (12,6 và 3,3)."
+                    },
+                    {
+                        id: "p1_10", num: 10,
+                        q: "Câu 10. Nước ta đẩy mạnh đánh bắt hải sản xa bờ do nguyên nhân chủ yếu là",
+                        options: [
+                            "A. ở vùng ven biển môi trường bị ô nhiễm.",
+                            "B. đã đầu tư trang thiết bị, phương tiện.",
+                            "C. hải sản ở ven bờ ngày càng suy giảm.",
+                            "D. ngư dân có nhiều kinh nghiệm đánh bắt."
+                        ],
+                        ans: 2,
+                        exp: "Do khai thác quá mức trong thời gian dài khiến nguồn lợi hải sản ven bờ suy giảm nghiêm trọng, vì vậy nước ta chủ trương đẩy mạnh đánh bắt xa bờ để vừa nâng cao sản lượng vừa bảo vệ nguồn lợi ven bờ và chủ quyền biển đảo."
+                    },
+                    {
+                        id: "p1_11", num: 11,
+                        q: "Câu 11. Thế mạnh lớn nhất của ngành công nghiệp dệt may nước ta là",
+                        options: [
+                            "A. hệ thống máy móc không cần hiện đại và chi phí thấp.",
+                            "B. truyền thống từ lâu đời với kinh nghiệm rất phong phú.",
+                            "C. nguồn lao động dồi dào và thị trường tiêu thụ rộng lớn.",
+                            "D. vốn đầu tư không nhiều và sử dụng nhiều lao động nữ."
+                        ],
+                        ans: 2,
+                        exp: "Công nghiệp dệt, may là ngành sử dụng nhiều lao động và hướng tới thị trường tiêu thụ. Nước ta có nguồn lao động dồi dào, chi phí hợp lí cùng thị trường tiêu thụ rộng lớn cả trong nước và xuất khẩu."
+                    },
+                    {
+                        id: "p1_12", num: 12,
+                        q: "Câu 12. Phần lớn diện tích trồng chè ở Tây Nguyên tập trung tại tỉnh",
+                        options: ["A. Gia Lai.", "B. Đắk Lắk.", "C. Kon Tum.", "D. Lâm Đồng."],
+                        ans: 3,
+                        exp: "Lâm Đồng có các cao nguyên cao trên 1000 m (như cao nguyên Lâm Viên, Di Linh) với khí hậu mát mẻ quanh năm rất thích hợp cho cây chè cận nhiệt phát triển, chiếm phần lớn diện tích chè ở Tây Nguyên."
+                    },
+                    {
+                        id: "p1_13", num: 13,
+                        q: "Câu 13. Dựa vào bảng số liệu GDP của nước ta giai đoạn 2010 – 2020. Để thể hiện quy mô và cơ cấu GDP của nước ta năm 2010 và năm 2020, biểu đồ nào sau đây là thích hợp nhất?",
+                        table: `
+                            <div class="table-scroll">
+                            <div class="table-caption">GDP CỦA NƯỚC TA GIAI ĐOẠN 2010 – 2020 (Đơn vị: tỉ đồng)</div>
+                            <table class="data-table">
+                                <thead><tr><th>Khu vực / Thành phần</th><th class="num">2010</th><th class="num">2020</th></tr></thead>
+                                <tbody>
+                                    <tr><td>Nông nghiệp, lâm nghiệp, thuỷ sản</td><td class="num">421 253</td><td class="num">565 987</td></tr>
+                                    <tr><td>Công nghiệp, xây dựng</td><td class="num">904 775</td><td class="num">2 955 806</td></tr>
+                                    <tr><td>Dịch vụ</td><td class="num">1 113 126</td><td class="num">3 365 060</td></tr>
+                                    <tr><td>Thuế sản phẩm trừ trợ cấp sản phẩm</td><td class="num">300 689</td><td class="num">705 470</td></tr>
+                                </tbody>
+                            </table>
+                            </div>
+                            <div class="table-source">(Nguồn: Niên giám thống kê Việt Nam năm 2016, năm 2022)</div>
+                        `,
+                        options: ["A. Tròn.", "B. Cột chồng.", "C. Miền.", "D. Cột đơn."],
+                        ans: 0,
+                        exp: "Từ khóa 'quy mô và cơ cấu' cho bảng số liệu có 2 mốc năm (≤ 3 năm) thì biểu đồ tròn (có bán kính khác nhau thể hiện quy mô) là dạng biểu đồ chuẩn xác và thích hợp nhất."
+                    },
+                    {
+                        id: "p1_14", num: 14,
+                        q: "Câu 14. Công nghiệp nước ta hiện nay",
+                        options: ["A. phát triển chế biến.", "B. có ít sản phẩm.", "C. tăng việc khai thác.", "D. ngành kém đa dạng."],
+                        ans: 0,
+                        exp: "Cơ cấu ngành công nghiệp nước ta hiện nay đa dạng, nhiều sản phẩm, chuyển dịch theo hướng giảm tỉ trọng công nghiệp khai thác (khai khoáng) và tăng tỉ trọng công nghiệp chế biến, chế tạo."
+                    },
+                    {
+                        id: "p1_15", num: 15,
+                        q: "Câu 15. Ngành công nghiệp dầu khí nước ta hiện nay",
+                        options: [
+                            "A. cơ sở vật chất kỹ thuật chưa tiến bộ.",
+                            "B. thu hút nhiều vốn đầu tư nước ngoài.",
+                            "C. tập trung ở thềm lục địa phía Bắc.",
+                            "D. đáp ứng đầy đủ nhu cầu trong nước."
+                        ],
+                        ans: 1,
+                        exp: "Công nghiệp khai thác và chế biến dầu khí đòi hỏi nguồn vốn lớn và công nghệ cao nên thu hút mạnh mẽ vốn đầu tư và liên doanh với nước ngoài. Hoạt động này tập trung chủ yếu ở thềm lục địa phía Nam."
+                    }
+                ],
+                part2: [
+                    {
+                        id: "p2_1", num: 1,
+                        context: `<strong>Câu 1. Cho bảng số liệu:</strong>
+                        <div class="table-scroll">
+                        <div class="table-caption">KHỐI LƯỢNG HÀNG HOÁ VẬN CHUYỂN VÀ LUÂN CHUYỂN BẰNG ĐƯỜNG BỘ Ở NƯỚC TA, GIAI ĐOẠN 2010 - 2021</div>
+                        <table class="data-table center">
+                            <thead><tr><th style="text-align:left">Tiêu chí</th><th>2010</th><th>2015</th><th>2020</th><th>2021</th></tr></thead>
+                            <tbody>
+                                <tr><td style="text-align:left"><strong>Khối lượng vận chuyển (triệu tấn)</strong></td><td>587,0</td><td>882,6</td><td>1 282,1</td><td>1 303,3</td></tr>
+                                <tr><td style="text-align:left"><strong>Khối lượng luân chuyển (tỉ tấn.km)</strong></td><td>36,2</td><td>51,5</td><td>73,5</td><td>75,3</td></tr>
+                            </tbody>
+                        </table>
+                        </div>
+                        <div class="table-source">(Nguồn: Niên giám thống kê Việt Nam năm 2022)</div>`,
+                        items: [
+                            { id: "p2_1a", text: "a) Qua các mốc năm trong bảng, khối lượng hàng hóa vận chuyển tăng liên tục.", ans: true, exp: "ĐÚNG. Khối lượng vận chuyển tăng đều qua các mốc: 587,0 (2010) → 882,6 (2015) → 1 282,1 (2020) → 1 303,3 triệu tấn (2021)." },
+                            { id: "p2_1b", text: "b) Qua các mốc năm trong bảng, khối lượng hàng hóa luân chuyển tăng nhưng không liên tục.", ans: false, exp: "SAI. Khối lượng luân chuyển cũng tăng liên tục qua các năm: 36,2 → 51,5 → 73,5 → 75,3 tỉ tấn.km." },
+                            { id: "p2_1c", text: "c) Tốc độ tăng của khối lượng luân chuyển hàng hóa nhanh hơn khối lượng vận chuyển hàng hóa.", ans: false, exp: "SAI. Giai đoạn 2010 - 2021: Khối lượng vận chuyển tăng 1303,3 / 587,0 ≈ 2,22 lần (222%), trong khi khối lượng luân chuyển tăng 75,3 / 36,2 ≈ 2,08 lần (208%). Như vậy vận chuyển tăng nhanh hơn luân chuyển." },
+                            { id: "p2_1d", text: "d) Biểu đồ cột là biểu đồ thích hợp nhất thể hiện tốc độ tăng trưởng khối lượng hàng hóa vận chuyển và luân chuyển bằng đường bộ ở nước ta giai đoạn 2010 – 2021.", ans: false, exp: "SAI. Để thể hiện 'tốc độ tăng trưởng' của các đối tượng qua nhiều năm, biểu đồ đường là thích hợp nhất." }
+                        ]
+                    },
+                    {
+                        id: "p2_2", num: 2,
+                        context: `<strong>Câu 2. Cho thông tin sau:</strong> Việt Nam đứng thứ hai về xuất khẩu cà phê và nhiều năm liền đứng đầu xuất khẩu cà phê nhân Robusta. Trong đó vùng Tây Nguyên nổi danh với những vùng cà phê bạt ngàn, với diện tích hơn 653.000 ha chiếm 91,2% diện tích và 93,2% sản lượng cà phê của cả nước vào năm 2022. Cây cà phê không chỉ có ý nghĩa về mặt kinh tế - xã hội mà có ý nghĩa to lớn về văn hóa, du lịch, ảnh hưởng trực tiếp đến nguồn thu nhập của đại đa số người dân ở Tây Nguyên. <em>(Nguồn: https://dantocmiennui.vn)</em>`,
+                        items: [
+                            { id: "p2_2a", text: "a) Tây Nguyên là vùng có diện tích cà phê lớn nhất nước ta.", ans: true, exp: "ĐÚNG. Năm 2022 Tây Nguyên đạt hơn 653.000 ha, chiếm tới 91,2% tổng diện tích cà phê của cả nước." },
+                            { id: "p2_2b", text: "b) Cây cà phê không có ý nghĩa về văn hóa và du lịch đối với người dân ở Tây Nguyên.", ans: false, exp: "SAI. Đoạn thông tin nêu rõ cây cà phê 'có ý nghĩa to lớn về văn hóa, du lịch' (như lễ hội cà phê Buôn Ma Thuột, du lịch trải nghiệm đồn điền cà phê...)." },
+                            { id: "p2_2c", text: "c) Năm 2022, Tây Nguyên chiếm trên 90% sản lượng cà phê của cả nước.", ans: true, exp: "ĐÚNG. Theo số liệu trong bài, năm 2022 Tây Nguyên chiếm 93,2% (> 90%) sản lượng cà phê cả nước." },
+                            { id: "p2_2d", text: "d) Điều kiện tự nhiên thuận lợi giúp Tây Nguyên phát triển mạnh cây cà phê vì có diện tích đất badan rộng lớn và khí hậu cận xích đạo.", ans: true, exp: "ĐÚNG. Tây Nguyên có các cao nguyên xếp tầng với đất badan màu mỡ trên diện rộng và khí hậu cận xích đạo có hai mùa mưa - khô rõ rệt rất thuận lợi cho trồng, thu hoạch và phơi sấy cà phê." }
+                        ]
+                    },
+                    {
+                        id: "p2_3", num: 3,
+                        context: `<strong>Câu 3. Cho bảng số liệu:</strong>
+                        <div class="table-scroll">
+                        <div class="table-caption">CƠ CẤU GDP (THEO GIÁ HIỆN HÀNH) PHÂN THEO VÙNG KINH TẾ - XÃ HỘI Ở NƯỚC TA, GIAI ĐOẠN 2010 – 2021 (Đơn vị: %)</div>
+                        <table class="data-table center">
+                            <thead><tr><th style="text-align:left">Vùng</th><th>2010</th><th>2015</th><th>2021</th></tr></thead>
+                            <tbody>
+                                <tr><td style="text-align:left">Trung du và miền núi Bắc Bộ</td><td>6,8</td><td>7,8</td><td>8,7</td></tr>
+                                <tr><td style="text-align:left">Đồng bằng sông Hồng</td><td>26,9</td><td>27,7</td><td>30,5</td></tr>
+                                <tr><td style="text-align:left">Bắc Trung Bộ và duyên hải miền Trung</td><td>13,1</td><td>14,2</td><td>14,7</td></tr>
+                                <tr><td style="text-align:left">Tây Nguyên</td><td>3,6</td><td>3,9</td><td>3,7</td></tr>
+                                <tr><td style="text-align:left">Đông Nam Bộ</td><td>37,2</td><td>34,2</td><td>30,6</td></tr>
+                                <tr><td style="text-align:left">Đồng bằng sông Cửu Long</td><td>12,4</td><td>12,2</td><td>11,8</td></tr>
+                            </tbody>
+                        </table>
+                        </div>
+                        <div class="table-source">(Nguồn: Tổng cục thống kê, 2022)</div>`,
+                        items: [
+                            { id: "p2_3a", text: "a) Tỉ trọng GDP của Đồng bằng sông Hồng và Đồng bằng sông Cửu Long đều giảm từ năm 2010 đến năm 2021.", ans: false, exp: "SAI. Tỉ trọng của Đồng bằng sông Hồng tăng liên tục từ 26,9% (2010) lên 30,5% (2021), chỉ có Đồng bằng sông Cửu Long giảm." },
+                            { id: "p2_3b", text: "b) Đông Nam Bộ luôn là vùng có tỉ trọng GDP cao nhất trong cơ cấu qua các năm.", ans: true, exp: "ĐÚNG. Tỉ trọng của Đông Nam Bộ lần lượt là 37,2% (2010), 34,2% (2015) và 30,6% (2021) — luôn đứng đầu cả nước." },
+                            { id: "p2_3c", text: "c) Tây Nguyên là vùng có tỉ trọng GDP thấp nhất.", ans: true, exp: "ĐÚNG. Tây Nguyên có tỉ trọng 3,6% (2010), 3,9% (2015) và 3,7% (2021), thấp nhất trong 6 vùng kinh tế - xã hội." },
+                            { id: "p2_3d", text: "d) Năm 2021, tỉ trọng GDP của Đồng bằng sông Hồng gấp đúng 3 lần tỉ trọng GDP của Đồng bằng sông Cửu Long.", ans: false, exp: "SAI. Năm 2021, tỉ lệ giữa Đồng bằng sông Hồng và Đồng bằng sông Cửu Long là 30,5 / 11,8 ≈ 2,58 lần (không phải đúng 3 lần)." }
+                        ]
+                    },
+                    {
+                        id: "p2_4", num: 4,
+                        context: `<strong>Câu 4. Cho thông tin sau:</strong> Cơ cấu ngành công nghiệp nước ta hiện nay tương đối đa dạng, có sự chuyển dịch theo hướng giảm tỉ trọng công nghiệp khai khoáng, tăng tỉ trọng nhóm ngành chế biến, chế tạo. Xu hướng này phù hợp với chiến lược phát triển kinh tế theo hướng công nghiệp hóa, hiện đại hóa, kinh tế tri thức của nước ta.`,
+                        items: [
+                            { id: "p2_4a", text: "a) Giảm tỉ trọng công nghiệp khai khoáng, tăng tỉ trọng nhóm ngành chế biến, chế tạo.", ans: true, exp: "ĐÚNG. Đây là hướng chuyển dịch cơ cấu nội bộ ngành công nghiệp tích cực của nước ta hiện nay nhằm nâng cao giá trị gia tăng." },
+                            { id: "p2_4b", text: "b) Việc tiếp cận công nghệ tiên tiến, hiện đại là một trong những nguyên nhân làm tăng tỉ trọng nhóm ngành chế biến, chế tạo.", ans: true, exp: "ĐÚNG. Thu hút đầu tư nước ngoài và ứng dụng công nghệ hiện đại giúp phát triển mạnh các ngành điện tử, cơ khí, chế biến thực phẩm..." },
+                            { id: "p2_4c", text: "c) Xu hướng chuyển dịch cơ cấu trong nhóm ngành công nghiệp nước ta chỉ chú trọng phát triển các ngành mũi nhọn để đáp ứng nhu cầu trong nước.", ans: false, exp: "SAI. Công nghiệp nước ta phát triển đa dạng các ngành, vừa đáp ứng nhu cầu trong nước vừa đẩy mạnh xuất khẩu ra thị trường thế giới." },
+                            { id: "p2_4d", text: "d) Sự chuyển dịch cơ cấu công nghiệp theo ngành hiện nay chủ yếu do phát triển các ngành công nghiệp phục vụ an ninh, quốc phòng.", ans: false, exp: "SAI. Nguyên nhân chủ yếu là do tác động của quá trình công nghiệp hóa, hiện đại hóa, hội nhập quốc tế, thu hút vốn và công nghệ." }
+                        ]
+                    }
+                ],
+                part3: [
+                    {
+                        id: "p3_1", num: 1,
+                        q: "Câu 1. Sản lượng thủy sản nước ta năm 2022 là 9,1 triệu tấn, trong đó tỉ trọng sản lượng nuôi trồng chiếm 56,0%. Hãy tính sản lượng thủy sản khai thác năm 2022 (đơn vị: triệu tấn, làm tròn kết quả đến một chữ số thập phân).",
+                        ans: "4,0", unit: "triệu tấn",
+                        exp: "Tỉ trọng sản lượng khai thác = 100% - 56,0% = 44,0%. Sản lượng thủy sản khai thác = 9,1 × 44,0% = 4,004 triệu tấn → làm tròn đến một chữ số thập phân là 4,0 triệu tấn."
+                    },
+                    {
+                        id: "p3_2", num: 2,
+                        q: "Câu 2. Năm 2023, quy mô GDP của nước ta đạt 10 221,8 nghìn tỉ đồng, trong đó giá trị tăng thêm của khu vực dịch vụ là 4 348,4 nghìn tỉ đồng. Tính tỉ trọng khu vực dịch vụ trong GDP cả nước năm 2023 (đơn vị: %, làm tròn kết quả đến một chữ số thập phân).",
+                        ans: "42,5", unit: "%",
+                        exp: "Tỉ trọng khu vực dịch vụ = (4 348,4 / 10 221,8) × 100 ≈ 42,54% → làm tròn đến một chữ số thập phân là 42,5%."
+                    },
+                    {
+                        id: "p3_3", num: 3,
+                        q: "Câu 3. Căn cứ vào bảng số liệu diện tích và sản lượng lúa của Bắc Trung Bộ giai đoạn 2010 - 2021, tính năng suất lúa của Bắc Trung Bộ năm 2021 (đơn vị: tạ/ha, làm tròn kết quả đến một chữ số thập phân).",
+                        table: `
+                            <div class="table-scroll">
+                            <div class="table-caption">DIỆN TÍCH VÀ SẢN LƯỢNG LÚA CỦA BẮC TRUNG BỘ GIAI ĐOẠN 2010 - 2021</div>
+                            <table class="data-table center">
+                                <thead><tr><th>Năm</th><th>2010</th><th>2015</th><th>2021</th></tr></thead>
+                                <tbody>
+                                    <tr><td style="text-align:left"><strong>Diện tích (nghìn ha)</strong></td><td>690,0</td><td>701,5</td><td>674,0</td></tr>
+                                    <tr><td style="text-align:left"><strong>Sản lượng (triệu tấn)</strong></td><td>3,4</td><td>3,8</td><td>3,9</td></tr>
+                                </tbody>
+                            </table>
+                            </div>
+                            <div class="table-source">(Nguồn: Niên giám thống kê Việt Nam năm 2011, 2016, 2022)</div>
+                        `,
+                        ans: "57,9", unit: "tạ/ha",
+                        exp: "Đổi đơn vị: Sản lượng 3,9 triệu tấn = 3 900 nghìn tấn = 39 000 nghìn tạ. Năng suất = Sản lượng / Diện tích = 39 000 / 674,0 ≈ 57,86 tạ/ha → làm tròn đến một chữ số thập phân là 57,9 tạ/ha."
+                    },
+                    {
+                        id: "p3_4", num: 4,
+                        q: "Câu 4. Căn cứ vào bảng số liệu khối lượng hàng hóa luân chuyển phân theo ngành vận tải của nước ta giai đoạn 2018 - 2021, cho biết khối lượng hàng hóa luân chuyển bằng đường biển năm 2021 gấp bao nhiêu lần năm 2018 (làm tròn kết quả đến hai chữ số thập phân).",
+                        table: `
+                            <div class="table-scroll">
+                            <div class="table-caption">KHỐI LƯỢNG HÀNG HÓA LUÂN CHUYỂN PHÂN THEO NGÀNH VẬN TẢI CỦA NƯỚC TA GIAI ĐOẠN 2018 - 2021 (Đơn vị: triệu tấn.km)</div>
+                            <table class="data-table center">
+                                <thead><tr><th>Năm</th><th>Đường bộ</th><th>Đường thủy nội địa</th><th>Đường biển</th><th>Đường hàng không</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>2018</strong></td><td>71 010,9</td><td>52 580,4</td><td>144 629,2</td><td>5 643,4</td></tr>
+                                    <tr><td><strong>2021</strong></td><td>74 579,8</td><td>54 025,2</td><td>156 248,8</td><td>14 051,1</td></tr>
+                                </tbody>
+                            </table>
+                            </div>
+                            <div class="table-source">(Nguồn: Niên giám thống kê Việt Nam 2021, NXB Thống kê, 2022)</div>
+                        `,
+                        ans: "1,08", unit: "lần",
+                        exp: "Số lần = Khối lượng luân chuyển đường biển năm 2021 / năm 2018 = 156 248,8 / 144 629,2 ≈ 1,0803 → làm tròn đến hai chữ số thập phân là 1,08 lần."
+                    },
+                    {
+                        id: "p3_5", num: 5,
+                        q: "Câu 5. Năm 2021, nước ta có sản lượng thủy sản khai thác là 3,9 triệu tấn và sản lượng thủy sản nuôi trồng là 4,9 triệu tấn. Tính tỉ trọng sản lượng thủy sản nuôi trồng của nước ta (làm tròn kết quả đến một chữ số thập phân của %).",
+                        ans: "55,7", unit: "%",
+                        exp: "Tổng sản lượng thủy sản = 3,9 + 4,9 = 8,8 triệu tấn. Tỉ trọng thủy sản nuôi trồng = (4,9 / 8,8) × 100 ≈ 55,68% → làm tròn đến một chữ số thập phân là 55,7%."
+                    },
+                    {
+                        id: "p3_6", num: 6,
+                        q: "Câu 6. Căn cứ vào bảng số liệu khối lượng hàng hóa vận chuyển phân theo khu vực vận tải năm 2020, tính tỉ trọng khối lượng hàng hóa vận chuyển ngoài nước năm 2020 (đơn vị: %, làm tròn kết quả đến một chữ số thập phân).",
+                        table: `
+                            <div class="table-scroll">
+                            <div class="table-caption">KHỐI LƯỢNG HÀNG HÓA VẬN CHUYỂN PHÂN THEO KHU VỰC VẬN TẢI (Đơn vị: nghìn tấn)</div>
+                            <table class="data-table center">
+                                <thead><tr><th>Năm</th><th>Tổng số</th><th>Trong nước</th></tr></thead>
+                                <tbody><tr><td><strong>2020</strong></td><td>1 621 536,0</td><td>1 593 832,9</td></tr></tbody>
+                            </table>
+                            </div>
+                            <div class="table-source">(Nguồn: gso.gov.vn)</div>
+                        `,
+                        ans: "1,7", unit: "%",
+                        exp: "Khối lượng vận chuyển ngoài nước = Tổng số - Trong nước = 1 621 536,0 - 1 593 832,9 = 27 703,1 nghìn tấn. Tỉ trọng ngoài nước = (27 703,1 / 1 621 536,0) × 100 ≈ 1,708% → làm tròn đến một chữ số thập phân là 1,7%."
+                    }
+                ]
+            },
+            de03: {
+                id: 'de03',
+                name: 'Đề 03',
+                subtitle: 'Đề 03 (40 ý) • Năm học 2026 - 2027 • Chạy 100% Ngoại Tuyến',
+                p1PointPerQuestion: 0.25,
+                part1: [
+                    {
+                        id: "p1_1", num: 1,
+                        q: "Câu 1. Khó khăn nào sau đây là chủ yếu về thị trường tiêu thụ của ngành thủy sản nước ta?",
+                        options: [
+                            "A. Nhiều nơi xâm nhập mặn diễn ra rất nghiêm trọng.",
+                            "B. Nguồn giống tự nhiên ở một số vùng khan hiếm.",
+                            "C. Thị trường tiêu thụ sản phẩm có nhiều biến động.",
+                            "D. Diện tích mặt nước ngày càng bị thu hẹp nhiều."
+                        ],
+                        ans: 2,
+                        exp: "Về mặt thị trường tiêu thụ, thủy sản nước ta gặp nhiều rào cản thương mại, yêu cầu khắt khe về chất lượng và giá cả/nhu cầu có nhiều biến động. Các đáp án A, B, D thuộc về điều kiện tự nhiên và nguồn giống."
+                    },
+                    {
+                        id: "p1_2", num: 2,
+                        q: "Câu 2. Đặc điểm nào sau đây không đúng với khu vực kinh tế Nhà nước ở Việt Nam?",
+                        options: [
+                            "A. Tỉ trọng không thay đổi qua các năm trong cơ cấu GDP.",
+                            "B. Tỉ trọng có xu hướng giảm trong thời gian dài nhưng có biến động.",
+                            "C. Nắm giữ các ngành và lĩnh vực kinh tế then chốt.",
+                            "D. Giữ vai trò chủ đạo trong nền kinh tế."
+                        ],
+                        ans: 0,
+                        exp: "Trong quá trình chuyển dịch cơ cấu thành phần kinh tế, tỉ trọng khu vực kinh tế Nhà nước có xu hướng giảm (do cổ phần hóa và phát triển kinh tế nhiều thành phần) chứ không giữ nguyên."
+                    },
+                    {
+                        id: "p1_3", num: 3,
+                        q: "Câu 3. Ý nghĩa xã hội của việc phát triển cây công nghiệp lâu năm ở nước ta là",
+                        options: [
+                            "A. khai thác hiệu quả tài nguyên đất, nước và khí hậu.",
+                            "B. tạo các nguồn hàng xuất khẩu có giá trị kinh tế cao.",
+                            "C. cung cấp nguyên liệu cho công nghiệp chế biến.",
+                            "D. góp phần vào việc phân bố lại dân cư và lao động."
+                        ],
+                        ans: 3,
+                        exp: "Phát triển vùng chuyên canh cây công nghiệp lâu năm ở trung du, miền núi giúp thu hút lao động từ đồng bằng lên, giải quyết việc làm, nâng cao đời sống và phân bố lại dân cư. A là ý nghĩa tự nhiên; B, C là ý nghĩa kinh tế."
+                    },
+                    {
+                        id: "p1_4", num: 4,
+                        q: "Câu 4. Đất feralit ở nước ta có màu đỏ vàng chủ yếu do",
+                        options: [
+                            "A. tích tụ nhiều ôxit sắt và ôxit nhôm.",
+                            "B. rửa trôi các chất bazơ dễ tan.",
+                            "C. quá trình tích tụ mùn mạnh.",
+                            "D. quá trình phong hóa mạnh mẽ."
+                        ],
+                        ans: 0,
+                        exp: "Trong điều kiện khí hậu nhiệt đới ẩm gió mùa, mưa nhiều rửa trôi các chất bazơ dễ tan làm tích tụ lại nhiều ôxit sắt (Fe2O3) và ôxit nhôm (Al2O3), tạo nên màu đỏ vàng đặc trưng của đất feralit."
+                    },
+                    {
+                        id: "p1_5", num: 5,
+                        q: "Câu 5. Thiên nhiên nước ta có sự phân hóa theo vĩ độ chủ yếu là do nguyên nhân nào sau đây?",
+                        options: [
+                            "A. Lãnh thổ trải dài theo chiều Bắc - Nam, tác động của gió mùa Đông Bắc.",
+                            "B. Ảnh hưởng của Biển Đông, gió mùa Tây Nam và tác động của dòng biển.",
+                            "C. Hướng của các dãy núi, tác động của dải hội tụ nhiệt đới và các cơn bão.",
+                            "D. Địa hình nước ta có sự phân hóa Đông - Tây, tác động của bão và áp thấp."
+                        ],
+                        ans: 0,
+                        exp: "Lãnh thổ kéo dài qua nhiều vĩ độ làm góc nhập xạ tăng dần từ Bắc vào Nam, kết hợp với hoạt động của gió mùa Đông Bắc suy yếu dần khi tiến về phía Nam tạo nên sự phân hóa thiên nhiên Bắc - Nam."
+                    },
+                    {
+                        id: "p1_6", num: 6,
+                        q: "Câu 6. Chăn nuôi gia cầm tập trung nhiều ở Đồng bằng sông Hồng chủ yếu là do vùng này có",
+                        options: [
+                            "A. nguồn lao động chất lượng.",
+                            "B. thị trường tiêu thụ lớn.",
+                            "C. cơ sở hạ tầng đồng bộ.",
+                            "D. mạng lưới sông, hồ dày đặc."
+                        ],
+                        ans: 1,
+                        exp: "Đồng bằng sông Hồng có số dân đông, mật độ dân số cao nhất cả nước, tập trung nhiều đô thị nên nhu cầu tiêu thụ thịt, trứng gia cầm rất lớn (kết hợp với nguồn thức ăn dồi dào từ trồng trọt)."
+                    },
+                    {
+                        id: "p1_7", num: 7,
+                        q: "Câu 7. Cho bảng số liệu diện tích (nghìn ha) và sản lượng (nghìn tấn) hồ tiêu của nước ta giai đoạn 2017 - 2021. Biểu đồ nào thích hợp nhất để thể hiện đồng thời sự thay đổi diện tích và sản lượng hồ tiêu (giữ nguyên hai đơn vị khác nhau)?",
+                        table: `
+                            <div class="table-scroll">
+                            <div class="table-caption">DIỆN TÍCH VÀ SẢN LƯỢNG HỒ TIÊU CỦA NƯỚC TA (2017 - 2021)</div>
+                            <table class="data-table center">
+                                <thead><tr><th style="text-align:left">Năm</th><th>2017</th><th>2019</th><th>2020</th><th>2021</th></tr></thead>
+                                <tbody>
+                                    <tr><td style="text-align:left"><strong>Diện tích (nghìn ha)</strong></td><td>152</td><td>140,2</td><td>131,8</td><td>129,2</td></tr>
+                                    <tr><td style="text-align:left"><strong>Sản lượng (nghìn tấn)</strong></td><td>252,5</td><td>264,9</td><td>270,2</td><td>288,2</td></tr>
+                                </tbody>
+                            </table>
+                            </div>
+                        `,
+                        options: [
+                            "A. Tròn.",
+                            "B. Miền.",
+                            "C. Cột chồng.",
+                            "D. Kết hợp cột và đường (hai trục tung)."
+                        ],
+                        ans: 3,
+                        exp: "Khi thể hiện 2 đối tượng có 2 đơn vị khác nhau (nghìn ha và nghìn tấn) qua các năm, biểu đồ kết hợp cột và đường (với 2 trục tung) là thích hợp nhất."
+                    },
+                    {
+                        id: "p1_8", num: 8,
+                        q: "Câu 8. Chất lượng nguồn lao động của nước ta ngày càng được nâng cao chủ yếu là do",
+                        options: [
+                            "A. số lượng lao động trong các công ty liên doanh tăng lên.",
+                            "B. những thành tựu trong phát triển văn hóa, giáo dục, y tế.",
+                            "C. mở thêm nhiều các trung tâm đào tạo và hướng nghiệp.",
+                            "D. phát triển mạnh ngành công nghiệp và dịch vụ nông thôn."
+                        ],
+                        ans: 1,
+                        exp: "Chất lượng lao động được đánh giá qua trình độ chuyên môn kỹ thuật, tác phong và thể lực; điều này có được chủ yếu nhờ những thành tựu trong phát triển văn hóa, giáo dục và y tế."
+                    },
+                    {
+                        id: "p1_9", num: 9,
+                        q: "Câu 9. Đặc điểm thiên nhiên nổi bật của miền Nam Trung Bộ và Nam Bộ nước ta là",
+                        options: [
+                            "A. địa hình cao, các dãy núi xen thung lũng sông có hướng tây bắc - đông nam.",
+                            "B. gió mùa Đông Bắc hoạt động mạnh, tạo nên mùa đông lạnh nhất ở nước ta.",
+                            "C. khí hậu cận xích đạo gió mùa, nền nhiệt cao quanh năm ở vùng thấp.",
+                            "D. đồi núi thấp chiếm ưu thế với các dãy núi có hướng vòng cung."
+                        ],
+                        ans: 2,
+                        exp: "Miền Nam Trung Bộ và Nam Bộ nằm ở vĩ độ thấp, không chịu ảnh hưởng trực tiếp của gió mùa Đông Bắc nên có khí hậu cận xích đạo gió mùa, nóng quanh năm. (A là Tây Bắc và Bắc Trung Bộ; B, D là Bắc Bộ và Đông Bắc Bắc Bộ)."
+                    },
+                    {
+                        id: "p1_10", num: 10,
+                        q: "Câu 10. Xu hướng nổi bật về trình độ kĩ thuật của ngành chăn nuôi nước ta hiện nay là",
+                        options: [
+                            "A. tăng tỉ trọng sản phẩm không giết thịt.",
+                            "B. ứng dụng tiến bộ khoa học và kĩ thuật.",
+                            "C. phát triển mạnh dịch vụ về giống, thú y.",
+                            "D. cơ cấu đàn vật nuôi ngày càng đa dạng."
+                        ],
+                        ans: 1,
+                        exp: "Câu hỏi nhấn mạnh về 'trình độ kĩ thuật' → xu hướng nổi bật là đẩy mạnh ứng dụng tiến bộ khoa học và kĩ thuật vào khâu giống, thức ăn, chuồng trại và chế biến."
+                    },
+                    {
+                        id: "p1_11", num: 11,
+                        q: "Câu 11. Nuôi trồng thủy sản ở nước ta hiện nay",
+                        options: [
+                            "A. đa dạng về đối tượng nuôi.",
+                            "B. tập trung ở các hồ thủy điện.",
+                            "C. sản lượng có xu hướng giảm.",
+                            "D. hoàn toàn nuôi công nghiệp."
+                        ],
+                        ans: 0,
+                        exp: "Nuôi trồng thủy sản nước ta hiện nay phát triển đa dạng cả nuôi nước ngọt, nước lợ và nước mặn với nhiều đối tượng có giá trị kinh tế cao (tôm sú, tôm thẻ chân trắng, cá tra, cá ba sa...)."
+                    },
+                    {
+                        id: "p1_12", num: 12,
+                        q: "Câu 12. Tại sao lương thực được Nhà nước quan tâm thường xuyên?",
+                        options: [
+                            "A. Thiếu lao động trong sản xuất và diện tích chủ yếu đồi núi.",
+                            "B. Nông nghiệp lúa nước còn lạc hậu, sử dụng công cụ thô sơ.",
+                            "C. Điều kiện tự nhiên của nước ta không phù hợp cho sản xuất.",
+                            "D. Nhằm đáp ứng nhu cầu của đời sống, sản xuất và xuất khẩu."
+                        ],
+                        ans: 3,
+                        exp: "Sản xuất lương thực có vai trò đặc biệt quan trọng nhằm đảm bảo an ninh lương thực quốc gia cho dân số đông, cung cấp thức ăn cho chăn nuôi và tạo nguồn hàng xuất khẩu."
+                    },
+                    {
+                        id: "p1_13", num: 13,
+                        q: "Câu 13. Vị trí địa lí nước ta",
+                        options: [
+                            "A. thuộc khu vực Đông Nam Á hải đảo.",
+                            "B. trong vùng hoạt động gió mậu dịch.",
+                            "C. nằm ở phía đông Thái Bình Dương.",
+                            "D. là một bộ phận của bán đảo Tiểu Á."
+                        ],
+                        ans: 1,
+                        exp: "Nước ta nằm hoàn toàn trong vùng nội chí tuyến bán cầu Bắc nên nằm trong vùng hoạt động thường xuyên của gió Mậu dịch (Tín phong)."
+                    },
+                    {
+                        id: "p1_14", num: 14,
+                        q: "Câu 14. Phát biểu nào sau đây không đúng với xu hướng chuyển dịch cơ cấu kinh tế nước ta hiện nay?",
+                        options: [
+                            "A. Chuyển dịch theo hướng công nghiệp hóa.",
+                            "B. Hình thành vùng động lực phát triển kinh tế.",
+                            "C. Tỉ trọng kinh tế Nhà nước có sự thay đổi.",
+                            "D. Quá trình chuyển dịch cơ cấu kinh tế đã hoàn tất."
+                        ],
+                        ans: 3,
+                        exp: "Quá trình chuyển dịch cơ cấu kinh tế ở nước ta vẫn đang tiếp tục diễn ra mạnh mẽ theo hướng công nghiệp hóa, hiện đại hóa chứ chưa hoàn tất."
+                    },
+                    {
+                        id: "p1_15", num: 15,
+                        q: "Câu 15. Tính đa dạng sinh học cao thể hiện ở",
+                        options: [
+                            "A. sự phong phú về thành phần loài, nguồn gen và hệ sinh thái.",
+                            "B. sự phân bố sinh vật.",
+                            "C. sự phát triển của sinh vật.",
+                            "D. diện tích rừng lớn."
+                        ],
+                        ans: 0,
+                        exp: "Theo định nghĩa địa lí sinh vật, tính đa dạng sinh học được biểu hiện ở 3 cấp độ: đa dạng về thành phần loài, đa dạng về nguồn gen và đa dạng về các kiểu hệ sinh thái."
+                    },
+                    {
+                        id: "p1_16", num: 16,
+                        q: "Câu 16. Sản lượng thủy sản khai thác có tốc độ tăng chậm hơn sản lượng thủy sản nuôi trồng chủ yếu là do",
+                        options: [
+                            "A. thị trường tiêu thụ nhỏ, có ít tiềm năng để đánh bắt thủy sản ở ngoài khơi.",
+                            "B. điều kiện tự nhiên không thích hợp cho đánh bắt, ngư dân ít kinh nghiệm.",
+                            "C. vốn đầu tư ít, điều kiện tự nhiên không thuận lợi, bão thường xuyên xảy ra.",
+                            "D. gặp khó khăn về phương tiện, nguồn lợi hải sản ven bờ suy giảm, thiên tai."
+                        ],
+                        ans: 3,
+                        exp: "Ngành khai thác phụ thuộc nhiều vào tự nhiên (bão, gió mùa), nguồn lợi thủy sản ven bờ bị suy giảm do khai thác quá mức trong khi phương tiện đánh bắt xa bờ còn hạn chế."
+                    },
+                    {
+                        id: "p1_17", num: 17,
+                        q: "Câu 17. Khu vực nào sau đây nổi bật về chăn nuôi cừu ở nước ta?",
+                        options: [
+                            "A. Duyên hải Nam Trung Bộ.",
+                            "B. Đồng bằng sông Cửu Long.",
+                            "C. Đồng bằng sông Hồng.",
+                            "D. Trung du và miền núi phía Bắc."
+                        ],
+                        ans: 0,
+                        exp: "Duyên hải Nam Trung Bộ (đặc biệt là Ninh Thuận, Bình Thuận) có khí hậu khô hạn, nhiều đồng cỏ khô rất thích hợp để phát triển chăn nuôi cừu và dê."
+                    },
+                    {
+                        id: "p1_18", num: 18,
+                        q: "Câu 18. Khu vực nào sau đây ở nước ta không thích hợp cho nuôi trồng thủy sản nước lợ?",
+                        options: [
+                            "A. Bãi triều.",
+                            "B. Đầm phá.",
+                            "C. Rừng ngập mặn ven biển.",
+                            "D. Ô trũng nước ngọt ở đồng bằng."
+                        ],
+                        ans: 3,
+                        exp: "Ô trũng ở đồng bằng chứa nước ngọt nên chỉ thích hợp để nuôi trồng thủy sản nước ngọt (cá, tôm càng xanh), không phải môi trường nước lợ."
+                    }
+                ],
+                part2: [
+                    {
+                        id: "p2_1", num: 1,
+                        context: `<strong>Câu 1. Cho bảng số liệu: Diện tích rừng của nước ta giai đoạn 1943 - 2021</strong> (Đơn vị: triệu ha)
+                        <div class="table-scroll">
+                        <table class="data-table center">
+                            <thead><tr><th style="text-align:left">Năm</th><th>1943</th><th>2010</th><th>2021</th></tr></thead>
+                            <tbody>
+                                <tr><td style="text-align:left"><strong>Tổng diện tích có rừng</strong></td><td>14,3</td><td>13,4</td><td>14,7</td></tr>
+                                <tr><td style="text-align:left">- Diện tích rừng tự nhiên</td><td>14,3</td><td>10,3</td><td>10,1</td></tr>
+                                <tr><td style="text-align:left">- Diện tích rừng trồng</td><td>0,0</td><td>3,1</td><td>4,6</td></tr>
+                            </tbody>
+                        </table>
+                        </div>`,
+                        items: [
+                            { id: "p2_1a", text: "a) Tỉ trọng diện tích rừng trồng tăng qua các mốc năm trong bảng.", ans: true, exp: "ĐÚNG. Tỉ trọng rừng trồng năm 1943 là 0%, năm 2010 là 3,1/13,4 ≈ 23,1%, năm 2021 là 4,6/14,7 ≈ 31,3% → tăng liên tục." },
+                            { id: "p2_1b", text: "b) Biểu đồ đường là dạng biểu đồ thích hợp nhất để thể hiện cơ cấu diện tích rừng của nước ta ở ba mốc năm trên.", ans: false, exp: "SAI. Để thể hiện cơ cấu ở 3 mốc năm (≤ 3 năm) thích hợp nhất là biểu đồ tròn hoặc cột chồng (tương đối), không dùng biểu đồ đường." },
+                            { id: "p2_1c", text: "c) Tổng diện tích có rừng tăng liên tục qua các mốc năm trong bảng.", ans: false, exp: "SAI. Từ năm 1943 đến 2010 tổng diện tích rừng giảm từ 14,3 xuống 13,4 triệu ha, sau đó mới tăng lên 14,7 triệu ha." },
+                            { id: "p2_1d", text: "d) Trong giai đoạn 1943 – 2021, diện tích rừng trồng tăng ít hơn tổng diện tích có rừng (tính theo triệu ha).", ans: false, exp: "SAI. Diện tích rừng trồng tăng: 4,6 - 0,0 = 4,6 triệu ha. Tổng diện tích rừng tăng: 14,7 - 14,3 = 0,4 triệu ha → Rừng trồng tăng nhiều hơn." }
+                        ]
+                    },
+                    {
+                        id: "p2_2", num: 2,
+                        context: `<strong>Câu 2. Cho thông tin sau:</strong> Diện tích trồng cây thực phẩm (rau, đậu,...) ngày càng tăng, đáp ứng nhu cầu tiêu dùng trong nước và một phần để xuất khẩu. Cây thực phẩm được trồng rộng khắp cả nước nhất là ven các thành phố lớn như Hà Nội, thành phố Hồ Chí Minh đã hình thành các vành đai rau, đậu.`,
+                        items: [
+                            { id: "p2_2a", text: "a) Các vùng trồng rau thường được phân bố ở ven thành phố lớn do nhu cầu của thị trường lớn.", ans: true, exp: "ĐÚNG. Thành phố lớn tập trung đông dân cư, nhu cầu tiêu thụ rau xanh hàng ngày rất lớn và đòi hỏi vận chuyển nhanh để giữ độ tươi." },
+                            { id: "p2_2b", text: "b) Sản lượng rau của nước ta tăng chủ yếu do hiện nay ít thiên tai hơn.", ans: false, exp: "SAI. Sản lượng rau tăng chủ yếu do mở rộng diện tích, tăng vụ, thâm canh và nhu cầu thị trường tăng; thiên tai hiện nay diễn biến phức tạp hơn." },
+                            { id: "p2_2c", text: "c) Các mô hình trồng rau hữu cơ, an toàn và ứng dụng công nghệ cao chỉ chú trọng tăng sản lượng, không quan tâm đến chất lượng sản phẩm.", ans: false, exp: "SAI. Mô hình rau hữu cơ, an toàn và công nghệ cao hướng tới mục tiêu hàng đầu là nâng cao chất lượng, đảm bảo vệ sinh an toàn thực phẩm." },
+                            { id: "p2_2d", text: "d) Đồng bằng sông Hồng và Đồng bằng sông Cửu Long là những vùng trồng cây thực phẩm quan trọng của nước ta.", ans: true, exp: "ĐÚNG. Đây là hai đồng bằng châu thổ lớn, đất phù sa màu mỡ, nguồn nước dồi dào và dân cư đông đúc nên trồng nhiều cây thực phẩm nhất cả nước." }
+                        ]
+                    },
+                    {
+                        id: "p2_3", num: 3,
+                        context: `<strong>Câu 3. Cho thông tin sau:</strong> Ngoài tính đa dạng, khí hậu Việt Nam còn rất thất thường, có năm rét sớm, năm rét muộn, năm mưa lớn, năm khô hạn, năm ít bão, năm nhiều bão khiến cho sự theo dõi thời tiết hằng năm để điều khiển thời vụ gieo trồng và việc chọn giống cây trồng chịu được thiên tai như rét, hạn, úng là một đòi hỏi thực tiễn. Như thế, khí hậu nước ta thất thường cả trong chế độ nhiệt, cả trong chế độ mưa.`,
+                        items: [
+                            { id: "p2_3a", text: "a) Nhiệt độ tháng 7 có phân hóa, biên độ nhiệt năm về phía Nam tăng dần.", ans: false, exp: "SAI. Càng vào phía Nam càng gần xích đạo, nền nhiệt cao đều quanh năm nên biên độ nhiệt năm giảm dần." },
+                            { id: "p2_3b", text: "b) Nhiệt độ tháng 1 phân hóa theo vĩ độ, mùa đông ở Bắc Bộ nhiệt ổn định.", ans: false, exp: "SAI. Mùa đông ở Bắc Bộ chịu tác động của các đợt không khí lạnh tràn về nên nhiệt độ biến động mạnh, thất thường." },
+                            { id: "p2_3c", text: "c) Khí hậu vùng Đông Bắc về mùa đông mang tính thất thường chủ yếu do hoạt động của áp thấp nhiệt đới.", ans: false, exp: "SAI. Tính thất thường về mùa đông ở Đông Bắc chủ yếu do hoạt động của gió mùa Đông Bắc (các đợt không khí lạnh tràn về sớm/muộn, mạnh/yếu khác nhau)." },
+                            { id: "p2_3d", text: "d) Nguyên nhân chủ yếu làm cho thời tiết ở miền Nam ít biến động hơn miền Bắc vào thời kì mùa đông là do hoạt động của gió Mậu dịch.", ans: true, exp: "ĐÚNG. Vào mùa đông, miền Nam không chịu ảnh hưởng của gió mùa Đông Bắc mà chịu tác động chủ yếu của gió Mậu dịch (Tín phong bán cầu Bắc) khô nóng, ổn định." }
+                        ]
+                    },
+                    {
+                        id: "p2_4", num: 4,
+                        context: `<strong>Câu 4. Cho thông tin sau:</strong> Sự chuyển dịch cơ cấu theo thành phần kinh tế là kết quả của đường lối phát triển nền kinh tế nhiều thành phần; tăng cường mở cửa, hội nhập với nền kinh tế thế giới; áp dụng cơ chế thị trường theo định hướng xã hội chủ nghĩa. Theo niên giám thống kê năm 2021, tỉ trọng thành phần kinh tế nhà nước chiếm 21,2%, kinh tế ngoài nhà nước chiếm 50,1%, kinh tế có vốn đầu tư nước ngoài chiếm 20%.`,
+                        items: [
+                            { id: "p2_4a", text: "a) Cơ cấu kinh tế theo thành phần của nước ta đang có sự chuyển dịch.", ans: true, exp: "ĐÚNG. Chuyển dịch theo hướng phát triển nền kinh tế hàng hóa nhiều thành phần." },
+                            { id: "p2_4b", text: "b) Năm 2021, trong ba thành phần kinh tế nêu trên, kinh tế nhà nước chiếm tỉ trọng nhỏ nhất.", ans: false, exp: "SAI. Theo số liệu: Kinh tế ngoài nhà nước (50,1%) &gt; Kinh tế nhà nước (21,2%) &gt; Kinh tế có vốn đầu tư nước ngoài (20%). Nhỏ nhất là khu vực có vốn đầu tư nước ngoài." },
+                            { id: "p2_4c", text: "c) Nguyên nhân chủ yếu nhất dẫn đến chuyển dịch cơ cấu kinh tế theo thành phần là do cuộc cách mạng khoa học kĩ thuật và quá trình công nghiệp hoá.", ans: false, exp: "SAI. Nguyên nhân chủ yếu nhất là do chính sách Đổi mới của Nhà nước (phát triển nền kinh tế thị trường định hướng XHCN, nhiều thành phần)." },
+                            { id: "p2_4d", text: "d) Để phát triển thể chế kinh tế thị trường định hướng xã hội chủ nghĩa và góp phần đẩy nhanh tiến trình hội nhập kinh tế quốc tế thì kinh tế tư nhân là một động lực quan trọng.", ans: true, exp: "ĐÚNG. Kinh tế tư nhân (nằm trong khu vực ngoài nhà nước) được xác định là một động lực quan trọng của nền kinh tế." }
+                        ]
+                    }
+                ],
+                part3: [
+                    {
+                        id: "p3_1", num: 1,
+                        q: "Câu 1. Cho bảng lưu lượng nước trung bình các tháng của sông Hồng tại trạm Hà Nội (Đơn vị: m³/s). Hỏi mùa cạn của sông Hồng kéo dài mấy tháng (quy ước tháng mùa cạn có lưu lượng trung bình tháng nhỏ hơn lưu lượng trung bình của 12 tháng)?",
+                        table: `
+                            <div class="table-scroll">
+                            <table class="data-table center">
+                                <thead><tr><th>Tháng</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr></thead>
+                                <tbody>
+                                    <tr><td><strong>Lưu lượng</strong></td><td>984</td><td>924</td><td>934</td><td>1061</td><td>1668</td><td>3080</td><td>5632</td><td>5262</td><td>3584</td><td>2647</td><td>1863</td><td>1159</td></tr>
+                                </tbody>
+                            </table>
+                            </div>
+                        `,
+                        ans: "7", unit: "tháng",
+                        exp: "Lưu lượng trung bình 12 tháng = (984 + 924 + 934 + 1061 + 1668 + 3080 + 5632 + 5262 + 3584 + 2647 + 1863 + 1159) / 12 = 28798 / 12 ≈ 2399,8 m³/s. Các tháng nhỏ hơn 2399,8 là: Tháng 11, 12, 1, 2, 3, 4, 5 → Có 7 tháng."
+                    },
+                    {
+                        id: "p3_2", num: 2,
+                        q: "Câu 2. Sản lượng thủy sản năm 2010: Khai thác đạt 2414,4 nghìn tấn, Nuôi trồng đạt 2728,3 nghìn tấn. Năm 2020: Khai thác đạt 3863,7 nghìn tấn, Nuôi trồng đạt 4633,5 nghìn tấn. Cho biết tổng sản lượng thủy sản năm 2020 tăng bao nhiêu phần trăm so với năm 2010 (làm tròn đến một chữ số thập phân).",
+                        ans: "65,2", unit: "%",
+                        exp: "Tổng năm 2010 = 2414,4 + 2728,3 = 5142,7 (nghìn tấn). Tổng năm 2020 = 3863,7 + 4633,5 = 8497,2 (nghìn tấn). Tốc độ tăng (%) = [(8497,2 - 5142,7) / 5142,7] × 100 ≈ 65,2%."
+                    },
+                    {
+                        id: "p3_3", num: 3,
+                        q: "Câu 3. Sản lượng thủy sản nuôi trồng của nước ta năm 2015 đạt 3550,7 nghìn tấn, năm 2021 đạt 4855,4 nghìn tấn. Cho biết sản lượng thủy sản nuôi trồng năm 2021 gấp bao nhiêu lần năm 2015 (làm tròn đến một chữ số thập phân)?",
+                        ans: "1,4", unit: "lần",
+                        exp: "Số lần = 4855,4 / 3550,7 ≈ 1,367 → làm tròn đến một chữ số thập phân là 1,4 lần."
+                    },
+                    {
+                        id: "p3_4", num: 4,
+                        q: "Câu 4. Biết trên đỉnh núi Pu-xai-lai-leng cao 2 711 m có nhiệt độ 14,5 °C. Không khí khô hạ xuống sườn khuất gió, cứ xuống 100 m nhiệt độ tăng 1 °C. Hãy tính nhiệt độ của khối khí ở độ cao 2 222 m (làm tròn kết quả đến một chữ số thập phân).",
+                        ans: "19,4", unit: "°C",
+                        exp: "Độ cao chênh lệch = 2711 - 2222 = 489 m. Không khí khô đi xuống tăng nhiệt: (489 / 100) × 1 = 4,89 °C. Nhiệt độ ở độ cao 2222 m = 14,5 + 4,89 = 19,39 °C → làm tròn là 19,4 °C."
+                    },
+                    {
+                        id: "p3_5", num: 5,
+                        q: "Câu 5. Năm 2014, tổng diện tích đất nước ta là 33 096,7 nghìn ha (đất nông nghiệp là 26 822,9 nghìn ha). Năm 2022, tổng diện tích là 33 134,5 nghìn ha (đất nông nghiệp là 27 994,3 nghìn ha). Tỉ trọng đất nông nghiệp năm 2022 cao hơn năm 2014 bao nhiêu điểm phần trăm (làm tròn đến hai chữ số thập phân)?",
+                        ans: "3,44", unit: "điểm %",
+                        exp: "Tỉ trọng năm 2014 = (26822,9 / 33096,7) × 100 ≈ 81,044%. Tỉ trọng năm 2022 = (27994,3 / 33134,5) × 100 ≈ 84,487%. Mức tăng = 84,487 - 81,044 = 3,443 → làm tròn là 3,44 điểm phần trăm."
+                    },
+                    {
+                        id: "p3_6", num: 6,
+                        q: "Câu 6. Số dân nước ta năm 2010: Nam 43,1 triệu người, Nữ 44,0 triệu người. Năm 2022: Nam 49,6 triệu người, Nữ 49,9 triệu người. Lấy năm 2010 = 100%, tốc độ tăng trưởng số dân nam năm 2022 cao hơn tốc độ tăng trưởng số dân nữ bao nhiêu điểm phần trăm (làm tròn đến một chữ số thập phân)?",
+                        ans: "1,7", unit: "điểm %",
+                        exp: "Tốc độ tăng trưởng Nam (2022) = (49,6 / 43,1) × 100 ≈ 115,08%. Tốc độ tăng trưởng Nữ (2022) = (49,9 / 44,0) × 100 ≈ 113,41%. Chênh lệch = 115,08 - 113,41 = 1,67 → làm tròn là 1,7 điểm phần trăm."
+                    }
+                ]
+            }
+        };
+
+        function createDefaultState() {
+            return {
+                mode: 'practice',
+                submitted: false,
+                filter: 'all',
+                elapsedSeconds: 0,
+                scrollY: 0,
+                p1: {},
+                p2: {},
+                p3: {}
+            };
+        }
+
+        let currentExamId = 'de01';
+        let state = createDefaultState();
+        let timerInterval = null;
+        let saveBadgeTimeout = null;
+        let scrollSaveTimeout = null;
+
+        function getCurrentExam() {
+            return EXAMS[currentExamId] || EXAMS.de01;
+        }
+
+        function getStorageKey(examId) {
+            return STORAGE_KEY_PREFIX + examId;
+        }
+
+        function normalizeNumber(str) {
+            if (typeof str !== 'string') return NaN;
+            const cleaned = str.trim().replace(/\s+/g, '').replace(',', '.');
+            if (!cleaned) return NaN;
+            return parseFloat(cleaned);
+        }
+
+        function isP3AnswerCorrect(qObj, rawStr) {
+            const userNum = normalizeNumber(rawStr);
+            const expectedNum = normalizeNumber(qObj.ans);
+            if (isNaN(userNum) || isNaN(expectedNum)) return false;
+            return Math.abs(userNum - expectedNum) < 0.0001;
+        }
+
+        function applyTheme(theme) {
+            document.documentElement.setAttribute('data-theme', theme);
+            const btn = document.getElementById('theme-btn');
+            if (btn) {
+                btn.textContent = theme === 'dark' ? '☀️ Nền sáng' : '🌙 Nền tối';
+            }
+        }
+
+        function toggleTheme() {
+            const current = document.documentElement.getAttribute('data-theme') || 'light';
+            const next = current === 'dark' ? 'light' : 'dark';
+            applyTheme(next);
+            try {
+                localStorage.setItem(THEME_KEY, next);
+            } catch (e) {}
+        }
+
+        function loadTheme() {
+            try {
+                const saved = localStorage.getItem(THEME_KEY);
+                if (saved === 'dark' || saved === 'light') {
+                    applyTheme(saved);
+                    return;
+                }
+            } catch (e) {}
+            const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+            applyTheme(prefersDark ? 'dark' : 'light');
+        }
+
+        function saveState(showIndicator = true) {
+            try {
+                state.scrollY = window.scrollY || 0;
+                localStorage.setItem(getStorageKey(currentExamId), JSON.stringify(state));
+                localStorage.setItem(ACTIVE_EXAM_KEY, currentExamId);
+                if (showIndicator) {
+                    const badge = document.getElementById('save-badge');
+                    if (badge) {
+                        badge.innerHTML = '<span class="offline-dot"></span> Đã lưu ngoại tuyến';
+                        badge.style.opacity = '1';
+                        clearTimeout(saveBadgeTimeout);
+                        saveBadgeTimeout = setTimeout(() => {
+                            badge.style.opacity = '0.85';
+                        }, 1200);
+                    }
+                }
+            } catch (e) {
+                console.warn('Không thể lưu localStorage:', e);
+            }
+        }
+
+        function loadExamState(examId) {
+            state = createDefaultState();
+            try {
+                const raw = localStorage.getItem(getStorageKey(examId));
+                if (raw) {
+                    const parsed = JSON.parse(raw);
+                    state = {
+                        mode: parsed.mode === 'exam' ? 'exam' : 'practice',
+                        submitted: Boolean(parsed.submitted),
+                        filter: ['all', 'unanswered', 'wrong'].includes(parsed.filter) ? parsed.filter : 'all',
+                        elapsedSeconds: Number(parsed.elapsedSeconds) || 0,
+                        scrollY: Number(parsed.scrollY) || 0,
+                        p1: parsed.p1 || {},
+                        p2: parsed.p2 || {},
+                        p3: parsed.p3 || {}
+                    };
+                }
+            } catch (e) {
+                console.warn('Không thể đọc localStorage:', e);
+            }
+        }
+
+        function switchExam(examId) {
+            if (!EXAMS[examId]) return;
+            if (examId === currentExamId) return;
+            saveState(false);
+            currentExamId = examId;
+            try {
+                localStorage.setItem(ACTIVE_EXAM_KEY, currentExamId);
+            } catch (e) {}
+            loadExamState(currentExamId);
+            renderQuiz();
+            document.getElementById('timer-display').textContent = formatTime(state.elapsedSeconds);
+            window.scrollTo({ top: state.scrollY || 0, behavior: 'smooth' });
+            showToast(`Đã chuyển sang ${getCurrentExam().name}`);
+        }
+
+        function formatTime(sec) {
+            const mins = Math.floor(sec / 60);
+            const secs = sec % 60;
+            return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        }
+
+        function startTimer() {
+            clearInterval(timerInterval);
+            document.getElementById('timer-display').textContent = formatTime(state.elapsedSeconds);
+            timerInterval = setInterval(() => {
+                if (state.mode === 'exam' && state.submitted) return;
+                state.elapsedSeconds += 1;
+                document.getElementById('timer-display').textContent = formatTime(state.elapsedSeconds);
+                if (state.elapsedSeconds % 5 === 0) {
+                    saveState(false);
+                }
+            }, 1000);
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            toast.textContent = msg;
+            toast.classList.add('show');
+            clearTimeout(toast._t);
+            toast._t = setTimeout(() => toast.classList.remove('show'), 2200);
+        }
+
+        function renderQuiz() {
+            const exam = getCurrentExam();
+            const p1Count = exam.part1.length;
+            const p1MaxScore = (p1Count * exam.p1PointPerQuestion).toFixed(1).replace('.', ',');
+
+            document.getElementById('exam-subtitle').textContent = exam.subtitle;
+            document.getElementById('exam-tab-de01').classList.toggle('active', currentExamId === 'de01');
+            document.getElementById('exam-tab-de03').classList.toggle('active', currentExamId === 'de03');
+            document.getElementById('modal-title-text').textContent = `Kết Quả Ôn Tập ${exam.name}`;
+            document.getElementById('modal-p1-label').textContent = `Phần I (${p1Count} câu)`;
+            document.getElementById('reset-modal-title').textContent = `Làm lại ${exam.name}?`;
+
+            const container = document.getElementById('quiz-container');
+            container.innerHTML = '';
+
+            // --- PHẦN I ---
+            let p1HTML = `
+                <section class="quiz-section">
+                    <div class="section-banner banner-p1">
+                        <h2 class="section-title">PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn (${p1MaxScore} điểm)</h2>
+                        <p class="section-desc">Thí sinh trả lời từ câu 1 đến câu ${p1Count}. Mỗi câu trả lời đúng được ${exam.p1PointPerQuestion.toFixed(2).replace('.', ',')} điểm.</p>
+                    </div>
+                    <div class="section-body">
+            `;
+            exam.part1.forEach((item) => {
+                p1HTML += `
+                    <div class="q-card" id="card_${item.id}">
+                        <p class="q-text">${item.q}</p>
+                        ${item.table || ''}
+                        <div class="options-grid">
+                            ${item.options.map((opt, idx) => `
+                                <button type="button" class="opt-btn" id="btn_${item.id}_${idx}" onclick="selectP1('${item.id}', ${idx})">
+                                    ${opt}
+                                </button>
+                            `).join('')}
+                        </div>
+                        <div class="exp-box hidden" id="exp_${item.id}">
+                            <div class="exp-title">💡 Lời giải chi tiết:</div>
+                            <div>${item.exp}</div>
+                        </div>
+                    </div>
+                `;
+            });
+            p1HTML += `</div></section>`;
+            container.innerHTML += p1HTML;
+
+            // --- PHẦN II ---
+            let p2HTML = `
+                <section class="quiz-section">
+                    <div class="section-banner banner-p2">
+                        <h2 class="section-title">PHẦN II. Câu trắc nghiệm đúng – sai (4,0 điểm)</h2>
+                        <p class="section-desc">Mỗi câu gồm 4 ý a, b, c, d. Điểm mỗi câu: đúng 1 ý (0,1đ), 2 ý (0,25đ), 3 ý (0,5đ), 4 ý (1,0đ).</p>
+                    </div>
+                    <div class="section-body">
+            `;
+            exam.part2.forEach((block) => {
+                p2HTML += `
+                    <div class="p2-box" id="card_${block.id}">
+                        <div class="p2-context">${block.context}</div>
+                        <div class="p2-list">
+                            ${block.items.map((sub) => `
+                                <div class="p2-item" id="sub_${sub.id}">
+                                    <div class="p2-item-top">
+                                        <span class="p2-statement">${sub.text}</span>
+                                        <div class="tf-group">
+                                            <button type="button" class="tf-btn" id="btn_${sub.id}_true" onclick="selectP2('${sub.id}', true)">ĐÚNG</button>
+                                            <button type="button" class="tf-btn" id="btn_${sub.id}_false" onclick="selectP2('${sub.id}', false)">SAI</button>
+                                        </div>
+                                    </div>
+                                    <div class="exp-box hidden" id="exp_${sub.id}">
+                                        ${sub.exp}
+                                    </div>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                `;
+            });
+            p2HTML += `</div></section>`;
+            container.innerHTML += p2HTML;
+
+            // --- PHẦN III ---
+            let p3HTML = `
+                <section class="quiz-section">
+                    <div class="section-banner banner-p3">
+                        <h2 class="section-title">PHẦN III. Câu trắc nghiệm trả lời ngắn (1,5 điểm)</h2>
+                        <p class="section-desc">Từ câu 1 đến câu ${exam.part3.length}. Mỗi câu trả lời đúng được 0,25 điểm (hỗ trợ nhập dấu phẩy hoặc dấu chấm).</p>
+                    </div>
+                    <div class="section-body">
+            `;
+            exam.part3.forEach((item) => {
+                p3HTML += `
+                    <div class="q-card" id="card_${item.id}">
+                        <p class="q-text">${item.q}</p>
+                        ${item.table || ''}
+                        <div class="p3-input-row">
+                            <input type="text" inputmode="decimal" class="p3-input" id="input_${item.id}"
+                                placeholder="Nhập đáp số..."
+                                oninput="onInputP3('${item.id}')"
+                                onkeypress="if(event.key==='Enter') checkP3('${item.id}')">
+                            <span class="p3-unit">${item.unit}</span>
+                            <button type="button" class="btn-check" id="btn_check_${item.id}" onclick="checkP3('${item.id}')">Kiểm tra</button>
+                            <span class="p3-status" id="status_${item.id}"></span>
+                        </div>
+                        <div class="exp-box hidden" id="exp_${item.id}">
+                            <div class="exp-title">🧮 Đáp án chuẩn: ${item.ans} ${item.unit}</div>
+                            <div>${item.exp}</div>
+                        </div>
+                    </div>
+                `;
+            });
+            p3HTML += `</div></section>`;
+            container.innerHTML += p3HTML;
+
+            renderPalette();
+            syncUI();
+        }
+
+        function renderPalette() {
+            const exam = getCurrentExam();
+            const pal = document.getElementById('question-palette');
+            let html = '';
+            exam.part1.forEach(q => {
+                html += `<button type="button" class="pal-btn" id="pal_${q.id}" onclick="jumpTo('card_${q.id}')" title="${exam.name} - Phần I - Câu ${q.num}">I.${q.num}</button>`;
+            });
+            exam.part2.forEach(b => {
+                html += `<button type="button" class="pal-btn" id="pal_${b.id}" onclick="jumpTo('card_${b.id}')" title="${exam.name} - Phần II - Câu ${b.num}">II.${b.num}</button>`;
+            });
+            exam.part3.forEach(q => {
+                html += `<button type="button" class="pal-btn" id="pal_${q.id}" onclick="jumpTo('card_${q.id}')" title="${exam.name} - Phần III - Câu ${q.num}">III.${q.num}</button>`;
+            });
+            pal.innerHTML = html;
+        }
+
+        function jumpTo(elementId) {
+            const el = document.getElementById(elementId);
+            if (el) {
+                if (el.classList.contains('hidden-by-filter')) {
+                    setFilter('all');
+                }
+                el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        function selectP1(qId, optIdx) {
+            if (state.mode === 'exam' && state.submitted) {
+                showToast('Bài thi đã nộp. Nhấn "Làm lại đề" để thực hiện lượt mới.');
+                return;
+            }
+            state.p1[qId] = optIdx;
+            saveState(true);
+            syncUI();
+        }
+
+        function selectP2(subId, val) {
+            if (state.mode === 'exam' && state.submitted) {
+                showToast('Bài thi đã nộp. Nhấn "Làm lại đề" để thực hiện lượt mới.');
+                return;
+            }
+            state.p2[subId] = val;
+            saveState(true);
+            syncUI();
+        }
+
+        function onInputP3(qId) {
+            if (state.mode === 'exam' && state.submitted) return;
+            const val = document.getElementById(`input_${qId}`).value;
+            if (!state.p3[qId]) state.p3[qId] = { raw: '', checked: false };
+            state.p3[qId].raw = val;
+            if (state.mode === 'exam') {
+                state.p3[qId].checked = false;
+            }
+            saveState(true);
+            updateStatsAndPalette();
+        }
+
+        function checkP3(qId) {
+            if (state.mode === 'exam' && state.submitted) return;
+            const inputEl = document.getElementById(`input_${qId}`);
+            const rawVal = inputEl.value.trim();
+            if (!rawVal) {
+                showToast('Vui lòng nhập giá trị trước khi kiểm tra.');
+                inputEl.focus();
+                return;
+            }
+            state.p3[qId] = { raw: rawVal, checked: true };
+            saveState(true);
+            syncUI();
+        }
+
+        function setMode(newMode) {
+            if (state.mode === newMode) return;
+            state.mode = newMode;
+            state.submitted = false;
+            if (newMode === 'practice') {
+                showToast('Chế độ Luyện tập: Hiển thị đáp án & giải thích ngay.');
+            } else {
+                showToast('Chế độ Thi thử: Ẩn đáp án cho tới khi bạn bấm Nộp bài.');
+            }
+            saveState(true);
+            syncUI();
+        }
+
+        function setFilter(filterType) {
+            state.filter = filterType;
+            ['all', 'unanswered', 'wrong'].forEach(f => {
+                const btn = document.getElementById(`filter-${f}`);
+                if (btn) btn.classList.toggle('active', f === filterType);
+            });
+            saveState(false);
+            applyFilters();
+        }
+
+        function applyFilters() {
+            const exam = getCurrentExam();
+            const reveal = (state.mode === 'practice') || (state.mode === 'exam' && state.submitted);
+
+            exam.part1.forEach(item => {
+                const card = document.getElementById(`card_${item.id}`);
+                const hasAns = state.p1[item.id] !== undefined;
+                const isWrong = hasAns && (state.p1[item.id] !== item.ans);
+                let show = true;
+                if (state.filter === 'unanswered') show = !hasAns;
+                else if (state.filter === 'wrong') show = reveal && isWrong;
+                card.classList.toggle('hidden-by-filter', !show);
+            });
+
+            exam.part2.forEach(block => {
+                const card = document.getElementById(`card_${block.id}`);
+                const answeredSub = block.items.filter(s => state.p2[s.id] !== undefined).length;
+                const hasWrongSub = block.items.some(s => state.p2[s.id] !== undefined && state.p2[s.id] !== s.ans);
+                let show = true;
+                if (state.filter === 'unanswered') show = (answeredSub < 4);
+                else if (state.filter === 'wrong') show = reveal && hasWrongSub;
+                card.classList.toggle('hidden-by-filter', !show);
+            });
+
+            exam.part3.forEach(item => {
+                const card = document.getElementById(`card_${item.id}`);
+                const entry = state.p3[item.id];
+                const hasAns = entry && entry.raw && entry.raw.trim() !== '';
+                const isEvaluated = (state.mode === 'practice' && entry && entry.checked) || (state.mode === 'exam' && state.submitted);
+                const isWrong = isEvaluated && (!hasAns || !isP3AnswerCorrect(item, entry.raw));
+                let show = true;
+                if (state.filter === 'unanswered') show = !hasAns;
+                else if (state.filter === 'wrong') show = reveal && isWrong;
+                card.classList.toggle('hidden-by-filter', !show);
+            });
+        }
+
+        function syncUI() {
+            const exam = getCurrentExam();
+            document.getElementById('mode-practice').classList.toggle('active', state.mode === 'practice');
+            document.getElementById('mode-exam').classList.toggle('active', state.mode === 'exam');
+
+            ['all', 'unanswered', 'wrong'].forEach(f => {
+                document.getElementById(`filter-${f}`).classList.toggle('active', state.filter === f);
+            });
+
+            const mainBtn = document.getElementById('submit-action-btn');
+            if (state.mode === 'exam' && !state.submitted) {
+                mainBtn.innerHTML = '🏁 Nộp bài &amp; Chấm điểm';
+            } else {
+                mainBtn.innerHTML = '📊 Xem bảng tổng kết điểm';
+            }
+
+            exam.part1.forEach(item => {
+                const selected = state.p1[item.id];
+                const hasAns = selected !== undefined;
+                const reveal = (state.mode === 'practice' && hasAns) || (state.mode === 'exam' && state.submitted);
+
+                item.options.forEach((_, idx) => {
+                    const btn = document.getElementById(`btn_${item.id}_${idx}`);
+                    btn.className = 'opt-btn';
+                    if (reveal) {
+                        if (idx === item.ans) {
+                            btn.classList.add('is-correct');
+                        } else if (hasAns && idx === selected && selected !== item.ans) {
+                            btn.classList.add('is-wrong');
+                        } else {
+                            btn.classList.add('is-dimmed');
+                        }
+                    } else if (hasAns && idx === selected) {
+                        btn.classList.add('selected-exam');
+                    }
+                });
+
+                const expEl = document.getElementById(`exp_${item.id}`);
+                expEl.classList.toggle('hidden', !reveal);
+            });
+
+            exam.part2.forEach(block => {
+                block.items.forEach(sub => {
+                    const selected = state.p2[sub.id];
+                    const hasAns = selected !== undefined;
+                    const reveal = (state.mode === 'practice' && hasAns) || (state.mode === 'exam' && state.submitted);
+
+                    const btnTrue = document.getElementById(`btn_${sub.id}_true`);
+                    const btnFalse = document.getElementById(`btn_${sub.id}_false`);
+                    btnTrue.className = 'tf-btn';
+                    btnFalse.className = 'tf-btn';
+
+                    if (reveal) {
+                        if (hasAns) {
+                            if (selected === true) {
+                                btnTrue.classList.add(sub.ans === true ? 'is-correct-solid' : 'is-wrong-solid');
+                                if (sub.ans === false) btnFalse.classList.add('is-correct-hint');
+                            } else {
+                                btnFalse.classList.add(sub.ans === false ? 'is-correct-solid' : 'is-wrong-solid');
+                                if (sub.ans === true) btnTrue.classList.add('is-correct-hint');
+                            }
+                        } else {
+                            if (sub.ans === true) btnTrue.classList.add('is-correct-hint');
+                            else btnFalse.classList.add('is-correct-hint');
+                        }
+                    } else if (hasAns) {
+                        if (selected === true) btnTrue.classList.add('selected-exam');
+                        else btnFalse.classList.add('selected-exam');
+                    }
+
+                    const expEl = document.getElementById(`exp_${sub.id}`);
+                    expEl.classList.toggle('hidden', !reveal);
+                });
+            });
+
+            exam.part3.forEach(item => {
+                const entry = state.p3[item.id] || { raw: '', checked: false };
+                const inputEl = document.getElementById(`input_${item.id}`);
+                const statusEl = document.getElementById(`status_${item.id}`);
+                const expEl = document.getElementById(`exp_${item.id}`);
+                const checkBtn = document.getElementById(`btn_check_${item.id}`);
+
+                if (inputEl.value !== entry.raw) {
+                    inputEl.value = entry.raw;
+                }
+
+                const reveal = (state.mode === 'practice' && entry.checked) || (state.mode === 'exam' && state.submitted);
+                checkBtn.style.display = (state.mode === 'exam') ? 'none' : 'inline-block';
+                inputEl.disabled = (state.mode === 'exam' && state.submitted);
+
+                inputEl.className = 'p3-input';
+                statusEl.innerHTML = '';
+
+                if (reveal) {
+                    const hasVal = entry.raw && entry.raw.trim() !== '';
+                    const ok = hasVal && isP3AnswerCorrect(item, entry.raw);
+                    if (ok) {
+                        inputEl.classList.add('is-correct');
+                        statusEl.innerHTML = '<span class="text-ok">✔ Chính xác!</span>';
+                    } else {
+                        inputEl.classList.add('is-wrong');
+                        statusEl.innerHTML = hasVal ? '<span class="text-err">✘ Chưa đúng</span>' : '<span class="text-err">✘ Bỏ trống</span>';
+                    }
+                    expEl.classList.remove('hidden');
+                } else {
+                    expEl.classList.add('hidden');
+                }
+            });
+
+            updateStatsAndPalette();
+            applyFilters();
+        }
+
+        function updateStatsAndPalette() {
+            const exam = getCurrentExam();
+            const p1Total = exam.part1.length;
+            const p2SubTotal = exam.part2.reduce((acc, b) => acc + b.items.length, 0);
+            const p3Total = exam.part3.length;
+            const totalItems = p1Total + p2SubTotal + p3Total;
+
+            const p1Answered = exam.part1.filter(q => state.p1[q.id] !== undefined).length;
+            const p2Answered = exam.part2.reduce((acc, b) => acc + b.items.filter(s => state.p2[s.id] !== undefined).length, 0);
+            const p3Answered = exam.part3.filter(q => state.p3[q.id] && state.p3[q.id].raw && state.p3[q.id].raw.trim() !== '').length;
+            const answeredItems = p1Answered + p2Answered + p3Answered;
+
+            const isHiddenExam = (state.mode === 'exam' && !state.submitted);
+
+            let p1Correct = 0;
+            exam.part1.forEach(item => {
+                const sel = state.p1[item.id];
+                const ok = (sel !== undefined && sel === item.ans);
+                if (ok) p1Correct++;
+
+                const palBtn = document.getElementById(`pal_${item.id}`);
+                if (palBtn) {
+                    palBtn.className = 'pal-btn';
+                    if (sel !== undefined) {
+                        if (isHiddenExam) palBtn.classList.add('done');
+                        else palBtn.classList.add(ok ? 'correct' : 'wrong');
+                    }
+                }
+            });
+            const p1Score = p1Correct * exam.p1PointPerQuestion;
+
+            let p2Score = 0;
+            let p2CorrectSub = 0;
+            exam.part2.forEach(block => {
+                let blockCorrect = 0;
+                let blockAnswered = 0;
+                block.items.forEach(sub => {
+                    const sel = state.p2[sub.id];
+                    if (sel !== undefined) {
+                        blockAnswered++;
+                        if (sel === sub.ans) {
+                            blockCorrect++;
+                            p2CorrectSub++;
+                        }
+                    }
+                });
+                if (blockCorrect === 1) p2Score += 0.1;
+                else if (blockCorrect === 2) p2Score += 0.25;
+                else if (blockCorrect === 3) p2Score += 0.5;
+                else if (blockCorrect === 4) p2Score += 1.0;
+
+                const palBtn = document.getElementById(`pal_${block.id}`);
+                if (palBtn) {
+                    palBtn.className = 'pal-btn';
+                    if (blockAnswered > 0) {
+                        if (isHiddenExam || blockAnswered < 4) palBtn.classList.add('done');
+                        else palBtn.classList.add(blockCorrect === 4 ? 'correct' : 'wrong');
+                    }
+                }
+            });
+
+            let p3Correct = 0;
+            exam.part3.forEach(item => {
+                const entry = state.p3[item.id];
+                const hasVal = entry && entry.raw && entry.raw.trim() !== '';
+                const evaluated = (state.mode === 'practice' && entry && entry.checked) || (state.mode === 'exam' && state.submitted);
+                const ok = evaluated && hasVal && isP3AnswerCorrect(item, entry.raw);
+                if (ok) p3Correct++;
+
+                const palBtn = document.getElementById(`pal_${item.id}`);
+                if (palBtn) {
+                    palBtn.className = 'pal-btn';
+                    if (hasVal) {
+                        if (!evaluated) palBtn.classList.add('done');
+                        else palBtn.classList.add(ok ? 'correct' : 'wrong');
+                    }
+                }
+            });
+            const p3Score = p3Correct * 0.25;
+
+            const totalScore = p1Score + p2Score + p3Score;
+            const totalCorrect = p1Correct + p2CorrectSub + p3Correct;
+
+            document.getElementById('answered-count').textContent = answeredItems;
+            document.getElementById('total-count').textContent = totalItems;
+
+            const correctWrapper = document.getElementById('correct-wrapper');
+            if (isHiddenExam) {
+                correctWrapper.style.display = 'none';
+                document.getElementById('score-display').textContent = '?.??';
+            } else {
+                correctWrapper.style.display = 'inline';
+                document.getElementById('correct-count').textContent = totalCorrect;
+                document.getElementById('score-display').textContent = totalScore.toFixed(2);
+            }
+
+            document.getElementById('modal-score').textContent = totalScore.toFixed(2);
+            document.getElementById('modal-time-sub').textContent = `${exam.name} • Môn Địa Lí 12 • Thời gian: ${formatTime(state.elapsedSeconds)}`;
+            document.getElementById('modal-p1').textContent = `${p1Correct}/${p1Total} (${p1Score.toFixed(2)}đ)`;
+            document.getElementById('modal-p2').textContent = `${p2CorrectSub}/${p2SubTotal} (${p2Score.toFixed(2)}đ)`;
+            document.getElementById('modal-p3').textContent = `${p3Correct}/${p3Total} (${p3Score.toFixed(2)}đ)`;
+        }
+
+        function handleMainAction() {
+            if (state.mode === 'exam' && !state.submitted) {
+                state.submitted = true;
+                saveState(true);
+                syncUI();
+                showToast('Đã nộp bài và chấm điểm!');
+            }
+            document.getElementById('summary-modal').classList.add('open');
+        }
+
+        function closeSummaryModal() {
+            document.getElementById('summary-modal').classList.remove('open');
+        }
+
+        function openResetModal() {
+            document.getElementById('reset-modal').classList.add('open');
+        }
+
+        function closeResetModal() {
+            document.getElementById('reset-modal').classList.remove('open');
+        }
+
+        function confirmResetQuiz() {
+            closeResetModal();
+            const currentMode = state.mode;
+            state = createDefaultState();
+            state.mode = currentMode;
+            try {
+                localStorage.removeItem(getStorageKey(currentExamId));
+            } catch (e) {}
+            saveState(true);
+            syncUI();
+            document.getElementById('timer-display').textContent = formatTime(state.elapsedSeconds);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            showToast(`Đã đặt lại toàn bộ bài làm ${getCurrentExam().name}!`);
+        }
+
+        function downloadQuiz() {
+            const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'On_Tap_Dia_Li_12_De_01_03_Offline.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+            showToast('Đang tải file app HTML gộp Đề 01 & Đề 03...');
+        }
+
+        window.addEventListener('scroll', () => {
+            clearTimeout(scrollSaveTimeout);
+            scrollSaveTimeout = setTimeout(() => {
+                saveState(false);
+            }, 600);
+        }, { passive: true });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            loadTheme();
+            try {
+                const savedExam = localStorage.getItem(ACTIVE_EXAM_KEY);
+                if (savedExam && EXAMS[savedExam]) {
+                    currentExamId = savedExam;
+                }
+            } catch (e) {}
+            loadExamState(currentExamId);
+            renderQuiz();
+            startTimer();
+            if (state.scrollY > 0) {
+                setTimeout(() => window.scrollTo(0, state.scrollY), 60);
+            }
+        });
+    </script>
+</body>
+</html>
